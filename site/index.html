@@ -19,51 +19,46 @@
 <body>
   <p class="preview" id="preview" hidden></p>
   <header class="top">
-    <div class="top__inner">
-      <a class="brand" href="./">
-        <span class="brand__tile" aria-hidden="true"></span>
-        <span><strong>{{title}}</strong><small data-t="tagline">{{tagline}}</small></span>
-      </a>
-      <nav class="top__nav">
-        <a id="about" href="sobre.html" data-t="about">Sobre</a>
-        <div class="langpick">
-          <button class="langpick__btn" id="lang" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Língua / Language">
-            <img class="flag" id="lang-flag" src="assets/flag-pt.svg" alt=""><span class="langpick__name" id="lang-name">Português</span><svg class="langpick__chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg>
-          </button>
-          <div class="langpick__menu" hidden>
-            <button type="button" data-lang="pt"><img class="flag" src="assets/flag-pt.svg" alt="">Português</button>
-            <button type="button" data-lang="en"><img class="flag" src="assets/flag-gb.svg" alt="">English</button>
-          </div>
+    <a class="brand" href="./"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="var(--blue)"/><circle cx="40" cy="0" r="22" fill="var(--red)"/><path d="M0 40V18l22 22z" fill="var(--yellow)"/></svg>
+      <span class="brand__text"><strong>{{title}}</strong><small data-t="tagline">{{tagline}}</small></span>
+    </a>
+    <nav class="top__nav">
+      <a class="top__link" id="about" href="sobre.html" data-t="about">Sobre</a>
+      <div class="langpick">
+        <button class="langpick__btn" id="lang" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Língua / Language">
+          <img class="flag" id="lang-flag" src="assets/flag-pt.svg" alt=""><span class="langpick__name" id="lang-name">Português</span><svg class="langpick__chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg>
+        </button>
+        <div class="langpick__menu" hidden>
+          <button type="button" data-lang="pt"><img class="flag" src="assets/flag-pt.svg" alt="">Português</button>
+          <button type="button" data-lang="en"><img class="flag" src="assets/flag-gb.svg" alt="">English</button>
         </div>
-        <a class="btn btn--primary" id="suggest" href="#" target="_blank" rel="noopener" data-t="suggest">+ Sugerir marca</a>
-      </nav>
-    </div>
+      </div>
+      <a class="btn" id="suggest" href="#" target="_blank" rel="noopener"><span aria-hidden="true">+</span><span class="btn__label" data-t="suggest">Sugerir marca</span></a>
+    </nav>
   </header>
 
-  <section class="filters" aria-label="Filtros">
-    <div class="filters__row">
-      <label class="search">
-        <span class="sr-only">Pesquisar</span>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
-        <input id="q" type="search" placeholder="Pesquisar marca, produto ou cidade" autocomplete="off">
-      </label>
-      <select id="district" aria-label="Distrito">
-        <option value="" data-t="allCountry">Todo o país</option>
-      </select>
-      <select id="made" aria-label="Produção / Production"></select>
-      <label class="toggle"><input type="checkbox" id="online"> <span data-t="online">Só com loja online</span></label>
-      <button class="favbtn" id="favs" type="button" aria-pressed="false">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.1A4.4 4.4 0 0 1 12 7.6a4.4 4.4 0 0 1 7.5 2.8c0 5.5-7.5 10.1-7.5 10.1z"/></svg>
-        <span data-t="favs">Favoritos</span> <span class="favbtn__n" id="favs-n"></span>
-      </button>
+  <section class="bar" aria-label="Pesquisa e filtros">
+    <label class="search">
+      <span class="sr-only" data-t="searchLabel">Pesquisar</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <input id="q" type="search" placeholder="Pesquisar marca, produto ou cidade" autocomplete="off">
+    </label>
+    <!-- No computador os filtros ficam nesta linha; no telemóvel abrem num painel em baixo. -->
+    <div class="sheet" id="filters" role="dialog" aria-modal="false" aria-labelledby="filters-title">
+      <div class="sheet__head"><h2 id="filters-title" data-t="filters">Filtros</h2><button class="sheet__close" type="button" data-close-filters aria-label="Fechar">×</button></div>
+      <label class="field"><span class="field__label" data-t="district">Distrito</span><select id="district"></select></label>
+      <label class="field"><span class="field__label" data-t="production">Produção</span><select id="made"></select></label>
+      <label class="check"><input type="checkbox" id="online"> <span data-t="online">Só com loja online</span></label>
+      <button class="favbtn" type="button" data-favs aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.1A4.4 4.4 0 0 1 12 7.6a4.4 4.4 0 0 1 7.5 2.8c0 5.5-7.5 10.1-7.5 10.1z"/></svg><span data-t="favs">Favoritos</span> <span class="n" data-favs-n></span></button>
+      <div class="sheet__foot">
+        <button class="linkbtn" type="button" id="clear" data-t="clear">Limpar</button>
+        <button class="btn btn--block" type="button" data-close-filters id="apply">Ver</button>
+      </div>
     </div>
-    <div class="chips" id="chips" role="group" aria-label="Categorias"></div>
   </section>
+  <div class="backdrop" id="backdrop" data-close-filters hidden></div>
 
-  <div class="viewtabs" role="tablist">
-    <button role="tab" data-view="list" aria-selected="true" data-t="list">Lista</button>
-    <button role="tab" data-view="map" aria-selected="false" data-t="map">Mapa</button>
-  </div>
+  <nav class="chips" id="chips" aria-label="Categorias"></nav>
 
   <main class="layout" data-view="list">
     <section class="results" aria-live="polite">
@@ -71,8 +66,11 @@
       <ul class="cards" id="cards"></ul>
       <div class="empty" id="empty" hidden>
         <p><strong data-t="emptyTitle">Nenhuma marca encontrada.</strong></p>
-        <p><span data-t="emptyText">Conhece uma que devia estar aqui?</span> <a class="suggest-link" href="#" target="_blank" rel="noopener" data-t="emptyLink">Sugira-a</a>.</p>
       </div>
+      <a class="cta suggest-link" href="#" target="_blank" rel="noopener">
+        <span class="cta__shape" aria-hidden="true"></span>
+        <span><strong data-t="ctaTitle">Falta alguma marca?</strong><br><span data-t="ctaText">Sugira-a — leva 2 minutos.</span></span>
+      </a>
     </section>
     <section class="mapwrap" aria-label="Mapa">
       <div id="map"></div>
@@ -88,6 +86,14 @@
     <p id="foot1">Projeto comunitário, sem fins lucrativos e sem ligação a nenhuma das marcas listadas.</p>
     <p id="foot2"><a href="sobre.html">Sobre &amp; regras</a> · <a href="sobre.html#privacidade">Privacidade</a></p>
   </footer>
+
+  <!-- Barra de baixo, só no telemóvel -->
+  <nav class="tabbar" aria-label="Vista">
+    <button type="button" data-view="list" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span data-t="list">Lista</span></button>
+    <button type="button" data-view="map" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-6.2-6-11a6 6 0 0 1 12 0c0 4.8-6 11-6 11z"/><circle cx="12" cy="10" r="2"/></svg><span data-t="map">Mapa</span></button>
+    <button type="button" data-favs aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.1A4.4 4.4 0 0 1 12 7.6a4.4 4.4 0 0 1 7.5 2.8c0 5.5-7.5 10.1-7.5 10.1z"/></svg><span data-t="favs">Favoritos</span><span class="n" data-favs-n></span></button>
+    <button type="button" id="open-filters" aria-expanded="false" aria-controls="filters"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><span data-t="filters">Filtros</span><span class="n" id="filters-n"></span></button>
+  </nav>
 
   <dialog id="detail" aria-labelledby="d-name"></dialog>
 

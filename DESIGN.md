@@ -26,4 +26,10 @@ To preview locally: `npm install && npm run dev`, then open http://localhost:808
 
 ## Current state
 
-Right now the site uses an azulejo-blue palette, the system serif for headings, and a CSS-drawn tile as the logo. It was a placeholder made by a non-designer, so everything is open to change.
+The site uses a **Bauhaus** look: function first, flat and geometric.
+- **Colours:** red, blue, yellow and black on warm off-white. The tokens sit at the top of `style.css`, and dark mode is handled there too.
+- **Font:** Jost, a geometric Futura-like typeface, stored in `site/assets/fonts` (OFL licence).
+- **Shapes carry meaning:** ● red = the brand's own factory in PT · ■ blue = made in PT by partner factories · ▲ yellow = to confirm. The same colours are used for the map pins.
+- **Phone layout:** search and categories at the top, a bottom bar (Lista / Mapa / Favoritos / Filtros), and the filters in a panel that slides up.
+
+Proposals that keep it this simple are very welcome.

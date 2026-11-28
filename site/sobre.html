@@ -10,10 +10,10 @@
 </head>
 <body>
   <header class="top">
-    <div class="top__inner">
-      <a class="brand" href="./"><span class="brand__tile" aria-hidden="true"></span>
-        <span><strong>{{title}}</strong><small>{{tagline}}</small></span></a>
-      <nav class="top__nav"><a href="./">← Diretório</a><div class="langpick">
+    <a class="brand" href="./"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="var(--blue)"/><circle cx="40" cy="0" r="22" fill="var(--red)"/><path d="M0 40V18l22 22z" fill="var(--yellow)"/></svg>
+      <span class="brand__text"><strong>{{title}}</strong><small>{{tagline}}</small></span></a>
+    <nav class="top__nav"><a class="top__link" href="./">← Diretório</a>
+      <div class="langpick">
           <button class="langpick__btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Língua / Language">
             <img class="flag" src="assets/flag-pt.svg" alt=""><span class="langpick__name">Português</span><svg class="langpick__chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg>
           </button>
@@ -21,8 +21,8 @@
             <a href="sobre.html" aria-current="true"><img class="flag" src="assets/flag-pt.svg" alt="">Português</a>
             <a href="about.html"><img class="flag" src="assets/flag-gb.svg" alt="">English</a>
           </div>
-        </div></nav>
-    </div>
+        </div>
+    </nav>
   </header>
   <main class="prose">
     <h1>Sobre</h1>
