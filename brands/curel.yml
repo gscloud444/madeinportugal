@@ -1,0 +1,24 @@
+name: Curel
+description: Cutelaria com fábrica e armazém em Santa Catarina, aberto a visitas.
+description_en: Cutlery maker with a factory and warehouse in Santa Catarina, open to visitors.
+categories:
+- cozinha
+keywords:
+- facas
+- cutelaria
+- talheres
+made_in: Santa Catarina, Caldas da Rainha
+district: Leiria
+website: https://curel.pt
+email: cutlery@curel.pt
+phone: +351 262 928 501
+locations:
+- label: Fábrica e armazém
+  kind: fabrica
+  address: Santa Catarina, Caldas da Rainha
+  lat: 39.44
+  lng: -9.039
+  approx: true
+  hours: seg–sex 9h–12h, 14h–18h
+source: comunidade
+added: '2026-11-28'

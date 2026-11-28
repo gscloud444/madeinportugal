@@ -1,0 +1,42 @@
+name: Cabeceiras.pt
+description: Cabeceiras e camas com fábrica e showroom em Vilela, Paredes, e lojas em Matosinhos, Lisboa e Sintra.
+description_en: Headboards and beds with a factory and showroom in Vilela, Paredes, plus shops in Matosinhos, Lisbon and Sintra.
+categories:
+- moveis
+keywords:
+- cabeceiras
+- camas
+- móveis
+- quarto
+made_in: Paredes
+district: Porto
+website: https://cabeceiras.pt
+email: info@cabeceiras.pt
+phone: +351 255 094 929
+locations:
+- label: Fábrica e showroom
+  kind: fabrica
+  address: Vilela, Paredes
+  lat: 41.23
+  lng: -8.36
+  approx: true
+- label: Loja Matosinhos
+  kind: loja
+  address: Matosinhos
+  lat: 41.182
+  lng: -8.689
+  approx: true
+- label: Loja Lisboa
+  kind: loja
+  address: Lisboa
+  lat: 38.7223
+  lng: -9.1393
+  approx: true
+- label: Loja Sintra
+  kind: loja
+  address: Sintra
+  lat: 38.8029
+  lng: -9.3817
+  approx: true
+source: comunidade
+added: '2026-11-28'

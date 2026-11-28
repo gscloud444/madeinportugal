@@ -1,0 +1,26 @@
+name: Cristema
+description: Talheres com fábrica e showroom em Vila Nova de Sande, Guimarães.
+description_en: Cutlery with a factory and showroom in Vila Nova de Sande, Guimarães.
+categories:
+- cozinha
+keywords:
+- talheres
+- faqueiros
+- mesa
+made_in: Vila Nova de Sande, Guimarães
+district: Braga
+website: https://cristema.com
+shop_url: https://cristema-store.com
+online_shop: true
+email: cristema@cristema.com
+phone: +351 253 576 487
+locations:
+- label: Fábrica e showroom
+  kind: fabrica
+  address: Vila Nova de Sande, Guimarães
+  lat: 41.41
+  lng: -8.36
+  approx: true
+  hours: showroom mediante marcação
+source: comunidade
+added: '2026-11-28'

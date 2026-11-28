@@ -8,6 +8,18 @@
   pt: Calçado
   en: Footwear
   icon: "👟"
+- id: cozinha
+  pt: Cozinha & Mesa
+  en: Kitchen & Tableware
+  icon: "🍽️"
+- id: texteis
+  pt: Têxteis-lar
+  en: Home Textiles
+  icon: "🛏️"
+- id: moveis
+  pt: Móveis & Colchões
+  en: Furniture & Mattresses
+  icon: "🛋️"
 - id: casa
   pt: Casa & Decoração
   en: Home & Decor

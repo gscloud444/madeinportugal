@@ -1,18 +1,23 @@
 name: Bordallo Pinheiro
-description: Faiança artística das Caldas da Rainha — couves, andorinhas e peças icónicas desde 1884.
-categories: [casa]
-keywords: [faiança, cerâmica, couve, loiça, andorinhas]
+description: Faiança artística das Caldas da Rainha.
+description_en: Art ceramics from Caldas da Rainha.
+categories:
+- casa
+- cozinha
+keywords:
+- faiança
+- cerâmica
+- loiça
+- couve
 made_in: Caldas da Rainha
 district: Leiria
 website: https://bordallopinheiro.com
-online_shop: true
 locations:
-  - label: Fábrica
-    kind: fabrica
-    address: Caldas da Rainha
-    lat: 39.4036
-    lng: -9.1376
+- label: Caldas da Rainha
+  kind: fabrica
+  address: Caldas da Rainha
+  lat: 39.4036
+  lng: -9.1376
+  approx: true
 source: comunidade
-sample: true
-added: 2026-11-27
-checked: 2026-11-27
+added: '2026-11-28'

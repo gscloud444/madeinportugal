@@ -1,0 +1,21 @@
+name: Blanky
+description: Loja online. Produtos fabricados pela Têxteis Leiper na fábrica de Pevidém.
+description_en: Online shop. Products made by Têxteis Leiper at its factory in Pevidém.
+categories:
+- texteis
+keywords:
+- mantas
+- cobertores
+- roupa de cama
+made_in: Pevidém, Guimarães
+district: Braga
+online_shop: true
+locations:
+- label: Fábrica (Têxteis Leiper)
+  kind: fabrica
+  address: Pevidém, Guimarães
+  lat: 41.417
+  lng: -8.342
+  approx: true
+source: comunidade
+added: '2026-11-28'

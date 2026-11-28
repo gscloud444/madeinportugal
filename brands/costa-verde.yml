@@ -1,0 +1,22 @@
+name: Costa Verde
+description: Porcelana com fábrica e outlet em Vagos.
+description_en: Porcelain with a factory and outlet in Vagos.
+categories:
+- cozinha
+keywords:
+- porcelana
+- loiça
+- pratos
+- mesa
+made_in: Vagos
+district: Aveiro
+website: https://costaverde.pt
+locations:
+- label: Fábrica e outlet
+  kind: fabrica
+  address: Vagos
+  lat: 40.556
+  lng: -8.683
+  approx: true
+source: comunidade
+added: '2026-11-28'

@@ -1,0 +1,20 @@
+name: Artame
+description: Panelas e utensílios de cozinha, com fábrica em Ermesinde.
+description_en: Cookware made at its factory in Ermesinde.
+categories:
+- cozinha
+keywords:
+- panelas
+- tachos
+- cozinha
+made_in: Ermesinde
+district: Porto
+locations:
+- label: Fábrica
+  kind: fabrica
+  address: Ermesinde
+  lat: 41.2167
+  lng: -8.55
+  approx: true
+source: comunidade
+added: '2026-11-28'

@@ -1,0 +1,26 @@
+name: Airbel
+description: Fragrâncias para casa, com instalações na Maia e showroom em Lisboa.
+description_en: Home fragrances, made in Maia with a showroom in Lisbon.
+categories:
+- casa
+keywords:
+- velas
+- ambientadores
+- fragrâncias
+made_in: Maia
+district: Porto
+locations:
+- label: Instalações
+  kind: fabrica
+  address: Maia
+  lat: 41.2357
+  lng: -8.6199
+  approx: true
+- label: Showroom
+  kind: loja
+  address: Lisboa
+  lat: 38.7223
+  lng: -9.1393
+  approx: true
+source: comunidade
+added: '2026-11-28'

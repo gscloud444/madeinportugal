@@ -1,0 +1,25 @@
+name: Recer
+description: Pavimentos e revestimentos cerâmicos, com fábrica e showroom em Oliveira do Bairro. Venda só através de revendedores.
+description_en: Ceramic floor and wall tiles, with a factory and showroom in Oliveira do Bairro. Sold only through resellers.
+categories:
+- casa
+keywords:
+- azulejos
+- pavimentos
+- revestimentos
+- cerâmica
+made_in: Oliveira do Bairro
+district: Aveiro
+website: https://recer.pt
+email: recer@recer.pt
+phone: +351 234 730 500
+locations:
+- label: Fábrica e showroom
+  kind: fabrica
+  address: Oliveira do Bairro
+  lat: 40.515
+  lng: -8.495
+  approx: true
+  hours: seg–sex 9h–13h, 14h–18h
+source: comunidade
+added: '2026-11-28'

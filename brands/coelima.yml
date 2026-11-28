@@ -1,0 +1,24 @@
+name: Coelima
+description: Têxteis-lar com fábrica e loja de fábrica em Pevidém. Visitas à fábrica mediante marcação.
+description_en: Home textiles with a factory and factory shop in Pevidém. Factory visits by appointment.
+categories:
+- texteis
+keywords:
+- roupa de cama
+- toalhas
+- lençóis
+made_in: Pevidém, Guimarães
+district: Braga
+website: https://coelimastore.pt
+email: coelimabymabera@gmail.com
+phone: +351 968 605 199
+locations:
+- label: Fábrica e loja de fábrica
+  kind: fabrica
+  address: Pevidém, Guimarães
+  lat: 41.417
+  lng: -8.342
+  approx: true
+  hours: seg–sáb 9h–19h · fábrica mediante marcação
+source: comunidade
+added: '2026-11-28'

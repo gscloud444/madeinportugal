@@ -1,0 +1,21 @@
+name: Icel
+description: Facas e cutelaria, com fábrica e loja de fábrica na Benedita.
+description_en: Knives and cutlery, with a factory and factory shop in Benedita.
+categories:
+- cozinha
+keywords:
+- facas
+- cutelaria
+- cozinha
+made_in: Benedita
+district: Leiria
+website: https://icel.pt
+locations:
+- label: Fábrica e loja de fábrica
+  kind: fabrica
+  address: Benedita
+  lat: 39.4245
+  lng: -8.9667
+  approx: true
+source: comunidade
+added: '2026-11-28'

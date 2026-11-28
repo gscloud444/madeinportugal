@@ -1,0 +1,31 @@
+name: Matcerâmica
+description: Cerâmica com fábrica na Batalha e loja aberta ao público em Fátima, o "Mercado da Cerâmica".
+description_en: Ceramics made in Batalha, with a shop open to the public in Fátima called "Mercado da Cerâmica".
+categories:
+- casa
+- cozinha
+keywords:
+- cerâmica
+- loiça
+- pavimentos
+made_in: Batalha
+district: Leiria
+website: https://matceramica.com
+email: mc@matceramica.com
+phone: +351 244 709 300
+locations:
+- label: Fábrica
+  kind: fabrica
+  address: Batalha
+  lat: 39.66
+  lng: -8.825
+  approx: true
+- label: Mercado da Cerâmica
+  kind: loja
+  address: Fátima
+  lat: 39.631
+  lng: -8.672
+  approx: true
+  hours: seg–sex 10h–13h, 14h–19h · sáb 10h–13h
+source: comunidade
+added: '2026-11-28'

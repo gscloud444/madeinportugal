@@ -1,0 +1,30 @@
+name: LusaTextil
+description: Têxteis-lar com fábrica em Fafe e loja-armazém aberta ao público em Águeda.
+description_en: Home textiles made in Fafe, with a warehouse shop open to the public in Águeda.
+categories:
+- texteis
+keywords:
+- roupa de cama
+- toalhas
+- mantas
+made_in: Fafe
+district: Braga
+website: https://lusatextil.pt
+email: online@lusatextil.pt
+phone: +351 234 136 782
+locations:
+- label: Fábrica
+  kind: fabrica
+  address: Fafe
+  lat: 41.45
+  lng: -8.17
+  approx: true
+- label: Loja e armazém
+  kind: loja
+  address: Águeda
+  lat: 40.5744
+  lng: -8.4481
+  approx: true
+  hours: seg–sex 9h30–12h, 13h30–19h · sáb 9h30–12h30
+source: comunidade
+added: '2026-11-28'

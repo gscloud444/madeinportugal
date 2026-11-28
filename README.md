@@ -4,7 +4,8 @@ A free, non-commercial directory of Portuguese brands that make their products i
 
 - **No server, no database, no costs.** It is a static site on GitHub Pages.
 - **One file per brand** in [`brands/`](brands/). The site is rebuilt automatically when anything changes.
-- **Brands are added through a form, not by email.** People fill in a GitHub form. You check it, add the `aprovado` label, and the brand goes live.
+- **Brands are added through a form, not by email.** People fill in a form: a GitHub one, or a Google Form for people without a GitHub account. Every suggestion lands as a GitHub issue. You check it, add the `aprovado` label, and the brand goes live.
+- **Portuguese and English.** Visitors switch with the PT/EN button. Brands can have an optional English description.
 
 ```
 brands/            one .yml per brand  ← the only "database"
@@ -28,6 +29,15 @@ docs/              legal notes and the maintainer playbook
 
 To **edit or remove** a brand, open its file in `brands/` on github.com and click ✏️ or 🗑. The site updates within about a minute.
 
+## Robots that run on their own
+
+| When | What | File |
+|---|---|---|
+| You add `aprovado` | Creates the brand file, publishes the site, closes the issue | `adicionar-marca.yml` |
+| Every day | Turns new Google Form answers into issues (once set up, see [docs/FORMULARIO-GOOGLE.md](docs/FORMULARIO-GOOGLE.md)) | `formulario-google.yml` |
+| 3rd of each month | Checks every website and opens an issue listing broken ones | `verificar-links.yml` |
+| When you click *Run workflow* | Looks up approximate addresses on OpenStreetMap to place pins more precisely | `afinar-localizacoes.yml` |
+
 ## Monthly, automatically
 
 On the 3rd of each month a bot checks every brand's website. If some don't respond, it opens one issue labelled `manutencao` listing them, with an "editar" link for each. This keeps the directory from going stale, which is the main way directories like this die.
@@ -37,15 +47,10 @@ On the 3rd of each month a bot checks every brand's website. If some don't respo
 1. In `data/site.yml`, set `contact_email` to a dedicated address, such as a free alias, not your personal one.
 2. **Settings → Pages → Source: GitHub Actions.**
 3. **Settings → Actions → General → Workflow permissions: Read and write.**
-4. Create the labels (Issues → Labels): `nova-marca`, `aprovado`, `precisa-correcao`, `correcao`, `design`, `manutencao`. You can also run:
-   ```bash
-   for l in nova-marca aprovado precisa-correcao correcao design manutencao; do gh label create "$l"; done
-   ```
-5. Delete the sample brands. They are marked `sample: true` and were written from general knowledge, not checked one by one:
-   ```bash
-   grep -l "sample: true" brands/*.yml | xargs git rm
-   ```
-6. Optional: add a custom domain in Settings → Pages (about €10/year) and update `url` in `data/site.yml`. Otherwise the site lives at https://gscloud444.github.io/madeinportugal/.
+4. Create the labels (Issues → Labels): `nova-marca`, `aprovado`, `precisa-correcao`, `correcao`, `design`, `manutencao`, `via-formulario`.
+5. Optional, for suggestions without a GitHub account: follow [docs/FORMULARIO-GOOGLE.md](docs/FORMULARIO-GOOGLE.md).
+6. On launch day, set `preview: false` in `data/site.yml`. That removes the "test version" banner and lets search engines index the site.
+7. Optional: add a custom domain in Settings → Pages (about €10/year) and update `url` in `data/site.yml`. Otherwise the site lives at https://gscloud444.github.io/madeinportugal/.
 
 **Renaming the site** means changing `title` in `data/site.yml`. Every page picks it up on the next build.
 

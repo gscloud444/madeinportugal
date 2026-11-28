@@ -1,0 +1,24 @@
+name: Maria Portugal Terracota
+description: Loja na Batalha com secção outlet das fábricas dos grupos Villacer, Vasicol e R&C.
+description_en: Shop in Batalha with an outlet section for the Villacer, Vasicol and R&C factories.
+categories:
+- casa
+keywords:
+- terracota
+- vasos
+- cerâmica
+- outlet
+made_in: Batalha
+district: Leiria
+website: https://mariaterracota.com
+email: geral@mariaterracota.com
+phone: +351 244 471 220
+locations:
+- label: Loja e outlet
+  kind: loja
+  address: Batalha
+  lat: 39.66
+  lng: -8.825
+  approx: true
+source: comunidade
+added: '2026-11-28'

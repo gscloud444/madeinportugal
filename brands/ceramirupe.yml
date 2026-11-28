@@ -1,0 +1,25 @@
+name: Ceramirupe
+description: Cerâmica com fábrica, loja de fábrica e showroom em Coz, Alcobaça.
+description_en: Ceramics with a factory, factory shop and showroom in Coz, Alcobaça.
+categories:
+- cozinha
+- casa
+keywords:
+- cerâmica
+- loiça
+- mesa
+made_in: Coz, Alcobaça
+district: Leiria
+website: https://ceramirupe.com
+email: info@ceramirupe.com
+phone: +351 262 540 100
+locations:
+- label: Loja de fábrica e showroom
+  kind: fabrica
+  address: Coz, Alcobaça
+  lat: 39.584
+  lng: -8.918
+  approx: true
+  hours: seg–sex 9h–17h30
+source: comunidade
+added: '2026-11-28'

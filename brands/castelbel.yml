@@ -1,0 +1,26 @@
+name: Castelbel
+description: Sabonetes e fragrâncias com fábrica e loja de fábrica no Castêlo da Maia.
+description_en: Soaps and fragrances with a factory and factory shop in Castêlo da Maia.
+categories:
+- beleza
+- casa
+keywords:
+- sabonetes
+- velas
+- fragrâncias
+- presentes
+made_in: Castêlo da Maia
+district: Porto
+website: https://castelbel.com
+email: geral@castelbel.com
+phone: +351 229 826 430
+locations:
+- label: Fábrica e loja de fábrica
+  kind: fabrica
+  address: Castêlo da Maia
+  lat: 41.27
+  lng: -8.6
+  approx: true
+  hours: seg–sex 10h–13h, 14h–18h · fábrica mediante marcação (épocas mais calmas)
+source: comunidade
+added: '2026-11-28'

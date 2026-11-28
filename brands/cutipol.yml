@@ -1,17 +1,38 @@
 name: Cutipol
-description: Talheres de design produzidos na região de Guimarães.
-categories: [casa]
-keywords: [talheres, garfos, facas, cozinha]
+description: Talheres de design com fábrica e showroom em Guimarães e lojas no Porto e em Lisboa.
+description_en: Design cutlery with a factory and showroom in Guimarães, and shops in Porto and Lisbon.
+categories:
+- cozinha
+keywords:
+- talheres
+- faqueiros
+- mesa
+- design
 made_in: Guimarães
 district: Braga
 website: https://cutipol.pt
-online_shop: true
+phone: +351 253 470 240
 locations:
-  - label: Guimarães
-    kind: sede
-    lat: 41.4425
-    lng: -8.2918
+- label: Fábrica e showroom
+  kind: fabrica
+  address: Guimarães
+  lat: 41.4425
+  lng: -8.2918
+  approx: true
+  hours: visitas à fábrica mediante marcação
+- label: Loja Porto
+  kind: loja
+  address: Porto
+  lat: 41.1496
+  lng: -8.6109
+  approx: true
+  hours: ter–sáb 10h–14h, 15h–19h
+- label: Loja Lisboa
+  kind: loja
+  address: Lisboa
+  lat: 38.7223
+  lng: -9.1393
+  approx: true
+  hours: ter–sáb 10h–14h, 15h–19h
 source: comunidade
-sample: true
-added: 2026-11-27
-checked: 2026-11-27
+added: '2026-11-28'

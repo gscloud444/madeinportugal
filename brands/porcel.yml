@@ -1,0 +1,24 @@
+name: Porcel
+description: Porcelana com fábrica, loja de fábrica e showroom em Oiã. Faz parte do roteiro de turismo industrial.
+description_en: Porcelain with a factory, factory shop and showroom in Oiã. Part of the industrial tourism route.
+categories:
+- cozinha
+keywords:
+- porcelana
+- loiça
+- mesa
+made_in: Oiã, Oliveira do Bairro
+district: Aveiro
+website: https://porcel.pt
+email: porcel@porcel.pt
+phone: +351 234 729 400
+locations:
+- label: Fábrica e loja de fábrica
+  kind: fabrica
+  address: Oiã, Oliveira do Bairro
+  lat: 40.542
+  lng: -8.538
+  approx: true
+  hours: seg–sex 8h30–12h30, 13h30–17h30
+source: comunidade
+added: '2026-11-28'

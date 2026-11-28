@@ -1,0 +1,21 @@
+name: Lameirinho
+description: Têxteis-lar com fábrica em Pevidém e várias lojas na zona Norte.
+description_en: Home textiles made in Pevidém, with several shops in the north.
+categories:
+- texteis
+keywords:
+- roupa de cama
+- toalhas
+- lençóis
+made_in: Pevidém, Guimarães
+district: Braga
+website: https://lameirinho.pt
+locations:
+- label: Fábrica
+  kind: fabrica
+  address: Pevidém, Guimarães
+  lat: 41.417
+  lng: -8.342
+  approx: true
+source: comunidade
+added: '2026-11-28'

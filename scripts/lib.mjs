@@ -13,8 +13,8 @@ export const districts = () => readYaml('data/districts.yml');
 
 const KEYS = new Set(['name', 'description', 'categories', 'made_in', 'district', 'website',
   'online_shop', 'instagram', 'facebook', 'email', 'phone', 'locations', 'source', 'sample',
-  'added', 'checked', 'issue', 'keywords', 'production', 'evidence']);
-const LOC_KEYS = new Set(['label', 'kind', 'address', 'lat', 'lng', 'approx']);
+  'added', 'checked', 'issue', 'keywords', 'production', 'evidence', 'description_en', 'shop_url', 'unverified']);
+const LOC_KEYS = new Set(['label', 'kind', 'address', 'lat', 'lng', 'approx', 'hours']);
 const KINDS = ['loja', 'fabrica', 'atelier', 'sede'];
 
 export const slugify = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '')
@@ -33,18 +33,26 @@ export function validate(b, slug, ctx) {
   else if (b.description.length > 280) e.push(`"description" tem ${b.description.length} caracteres (máx. 280)`);
   if (!Array.isArray(b?.categories) || !b.categories.length) e.push('falta "categories"');
   else for (const c of b.categories) if (!ctx.catIds.has(c)) e.push(`categoria desconhecida "${c}"`);
-  if (!b?.made_in?.trim()) e.push('falta "made_in" (onde é produzido)');
-  if (!ctx.districts[b?.district]) e.push(`"district" inválido: "${b?.district}"`);
+  if (b?.description_en?.length > 280) e.push('"description_en" tem mais de 280 caracteres');
+  // Marcas só online (sem morada conhecida) podem não ter distrito — não aparecem no mapa.
+  const onlineOnly = !b?.locations?.length && !b?.district;
+  if (!onlineOnly) {
+    if (!b?.made_in?.trim()) e.push('falta "made_in" (onde é produzido)');
+    if (!ctx.districts[b?.district]) e.push(`"district" inválido: "${b?.district}"`);
+  }
+  if (b?.shop_url && !isUrl(b.shop_url)) e.push('"shop_url" tem de começar por https://');
+  if (b?.phone && !(typeof b.phone === 'string' || (Array.isArray(b.phone) && b.phone.every((p) => typeof p === 'string')))) e.push('"phone" deve ser texto ou lista');
   if (b?.production && !['full', 'mostly'].includes(b.production)) e.push('"production" deve ser "full" (100% PT) ou "mostly" (maioritariamente)');
   if (b?.evidence && !isUrl(b.evidence)) e.push('"evidence" tem de ser um link https://');
   if (b?.keywords && (!Array.isArray(b.keywords) || b.keywords.some((k) => typeof k !== 'string'))) e.push('"keywords" deve ser uma lista de palavras');
   if (b?.website && !isUrl(b.website)) e.push('"website" tem de começar por https://');
   if (b?.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(b.email)) e.push('"email" inválido');
   if (b?.instagram && !/^[A-Za-z0-9._]{1,30}$/.test(b.instagram)) e.push('"instagram" deve ser só o nome de utilizador, sem @ nem link');
-  if (!b?.website && !b?.instagram && !b?.email && !b?.phone) e.push('indique pelo menos um contacto (website, instagram, email ou telefone)');
+  if (!b?.website && !b?.instagram && !b?.email && !b?.phone && !b?.locations?.length) e.push('indique pelo menos um contacto ou uma morada');
   for (const [i, l] of (b?.locations ?? []).entries()) {
     for (const k of Object.keys(l)) if (!LOC_KEYS.has(k)) e.push(`locations[${i}]: campo desconhecido "${k}"`);
     if (l.kind && !KINDS.includes(l.kind)) e.push(`locations[${i}].kind deve ser um de: ${KINDS.join(', ')}`);
+    if (l.hours && typeof l.hours !== 'string') e.push(`locations[${i}].hours deve ser texto`);
     if (typeof l.lat !== 'number' || typeof l.lng !== 'number') e.push(`locations[${i}]: faltam lat/lng`);
     else if (!inPortugal(l.lat, l.lng)) e.push(`locations[${i}]: coordenadas fora de Portugal`);
   }

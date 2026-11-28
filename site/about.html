@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — {{title}}</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="pt" href="sobre.html">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top__inner">
+      <a class="brand" href="./"><span class="brand__tile" aria-hidden="true"></span>
+        <span><strong>{{title}}</strong><small>{{tagline_en}}</small></span></a>
+      <nav class="top__nav"><a href="./">← Directory</a><a class="lang" href="sobre.html" aria-label="Versão portuguesa">PT</a></nav>
+    </div>
+  </header>
+  <main class="prose">
+    <h1>About</h1>
+    <p class="lead">A free, non-profit community directory of Portuguese brands that make their products in Portugal.</p>
+    <p>No ads, no affiliate links, no discount codes and no paid listings. No brand pays or gets special treatment, and the project is not affiliated with any of them.</p>
+    <p>The list started from collections put together by the r/portugal community — thank you to everyone who made them.</p>
+
+    <h2 id="rules">Which brands are included</h2>
+    <ul>
+      <li>Portuguese brands <strong>producing in Portugal</strong> (fully or mostly).</li>
+      <li>At least one public contact or address.</li>
+      <li>Active — selling today, online or in a shop.</li>
+      <li>Importers/resellers and products only "designed in Portugal" are not included.</li>
+    </ul>
+    <p>"Made in Portugal" here means <em>as stated by the brand or the community</em>. It is not an official seal or certification — always check with the brand.
+      Brands marked <strong>to confirm</strong> were suggested, but nobody has confirmed yet where they are made.</p>
+
+    <h2 id="suggest">How to suggest a brand</h2>
+    <ol class="steps">
+      <li>Open the <a class="js-suggest" href="#">suggestion form</a><span class="js-noform"> (needs a free GitHub account)</span><span class="js-form" hidden> — no account needed</span>. The form is in Portuguese; answers in English are fine.</li>
+      <li>Fill it in — it takes 2 minutes.</li>
+      <li>Suggestions are reviewed. Once approved, the brand appears on the site automatically.</li>
+    </ol>
+    <p>Suggestions by email, DM or comment are not processed — the form makes sure every entry has the same information.</p>
+
+    <h2 id="remove">Are you a listed brand?</h2>
+    <p>You can ask for your brand to be corrected or removed at any time using the <a class="js-fix" href="#">correction form</a>,
+      or by email to <a class="js-mail" href="#"></a>. Removal requests from the brand itself are granted, no questions asked.</p>
+    <p>Brand names and trademarks belong to their owners and are used only to identify the brands. We don't use logos or photos without permission.</p>
+
+    <h2 id="privacy">Privacy</h2>
+    <ul>
+      <li><strong>No cookies, no analytics, no tracking.</strong> The site only stores your language choice in your browser.</li>
+      <li>The <strong>"Near me"</strong> button asks your browser for your location only to sort the list by distance. It stays on your device and is never sent or stored.</li>
+      <li>The site is hosted on GitHub Pages (GitHub, Inc.), which logs visitor IP addresses for security — see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</li>
+      <li>The map loads images from OpenStreetMap Foundation servers, which receive your IP — see the <a href="https://osmfoundation.org/wiki/Privacy_Policy">OSMF privacy policy</a>.</li>
+      <li class="js-form" hidden>The no-account suggestion form is a Google Form (Google). It doesn't ask for your name or email; answers become public on GitHub once reviewed.</li>
+      <li>We only publish public business information. If a listed contact identifies a person (e.g. a sole trader) and they want it removed, ask for removal as above.</li>
+    </ul>
+
+    <h2>Want to help?</h2>
+    <p>We're looking for help with the site's <strong>design</strong>. If you're a designer, <a class="js-design" href="#">send a proposal</a> — no coding needed.
+      Some brands still have incomplete information: see the <a class="js-repo" href="#">list on GitHub</a>.</p>
+
+    <h2>Licence</h2>
+    <p>Directory data is available under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> and the code under the MIT licence.
+      The map uses data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> and the <a href="https://leafletjs.com">Leaflet</a> library.</p>
+  </main>
+  <footer class="foot"><p><a href="./">Back to the directory</a></p></footer>
+  <script src="about.js"></script>
+</body>
+</html>

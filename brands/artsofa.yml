@@ -1,0 +1,30 @@
+name: ArtSofá
+description: Sofás com fábrica e loja em Guimarães e outra loja em Famalicão.
+description_en: Sofas with a factory and shop in Guimarães, and another shop in Famalicão.
+categories:
+- moveis
+keywords:
+- sofás
+- estofos
+- móveis
+made_in: Guimarães
+district: Braga
+website: https://artsofa.pt
+email: artsofagmr2014@gmail.com
+phone: +351 253 089 488
+locations:
+- label: Fábrica e loja
+  kind: fabrica
+  address: Guimarães
+  lat: 41.4425
+  lng: -8.2918
+  approx: true
+  hours: seg–sex 9h–12h30, 13h30–18h · loja também ao sábado
+- label: Loja Famalicão
+  kind: loja
+  address: Vila Nova de Famalicão
+  lat: 41.408
+  lng: -8.519
+  approx: true
+source: comunidade
+added: '2026-11-28'

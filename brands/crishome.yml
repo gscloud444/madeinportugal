@@ -1,0 +1,24 @@
+name: Crishome
+description: Têxteis-lar com fábrica e loja de fábrica em Vila Nova de Sande. Visitas à fábrica mediante marcação.
+description_en: Home textiles with a factory and factory shop in Vila Nova de Sande. Factory visits by appointment.
+categories:
+- texteis
+keywords:
+- roupa de cama
+- toalhas
+- cortinados
+made_in: Vila Nova de Sande, Guimarães
+district: Braga
+website: https://crishometex.pt
+email: geral@crishometex.pt
+phone: +351 253 088 155
+locations:
+- label: Fábrica e loja de fábrica
+  kind: fabrica
+  address: Vila Nova de Sande, Guimarães
+  lat: 41.41
+  lng: -8.36
+  approx: true
+  hours: seg–sex 9h–12h30, 14h–18h · fábrica mediante marcação
+source: comunidade
+added: '2026-11-28'

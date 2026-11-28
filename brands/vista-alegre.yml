@@ -1,18 +1,27 @@
 name: Vista Alegre
-description: Porcelana e cristal desde 1824, com fábrica e museu em Ílhavo.
-categories: [casa]
-keywords: [porcelana, cristal, loiça, pratos, chávenas]
+description: Porcelana e cristal com fábrica em Ílhavo. No local há o Museu Vista Alegre, loja de fábrica e outlet.
+description_en: 'Porcelain and crystal made in Ílhavo. On site: the Vista Alegre Museum, a factory shop and an outlet.'
+categories:
+- cozinha
+- casa
+keywords:
+- porcelana
+- cristal
+- loiça
+- pratos
+- chávenas
 made_in: Ílhavo
 district: Aveiro
 website: https://vistaalegre.com
-online_shop: true
+email: geral@vistaalegre.com
+phone: +351 234 320 600
 locations:
-  - label: Fábrica e Museu
-    kind: fabrica
-    address: Lugar da Vista Alegre, Ílhavo
-    lat: 40.5859
-    lng: -8.6866
+- label: Museu, loja de fábrica e outlet
+  kind: loja
+  address: Vista Alegre, Ílhavo
+  lat: 40.5859
+  lng: -8.6866
+  approx: true
+  hours: todos os dias 10h–19h30 · museu com bilhete
 source: comunidade
-sample: true
-added: 2026-11-27
-checked: 2026-11-27
+added: '2026-11-28'

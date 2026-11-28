@@ -1,0 +1,22 @@
+name: Silampos
+description: Panelas, tachos e frigideiras, com fábrica e loja própria em São João da Madeira.
+description_en: Pots and pans, with its own factory and shop in São João da Madeira.
+categories:
+- cozinha
+keywords:
+- panelas
+- tachos
+- frigideiras
+- cozinha
+made_in: São João da Madeira
+district: Aveiro
+website: https://silampos.pt
+locations:
+- label: Fábrica e loja
+  kind: fabrica
+  address: São João da Madeira
+  lat: 40.8936
+  lng: -8.4906
+  approx: true
+source: comunidade
+added: '2026-11-28'

@@ -1,0 +1,19 @@
+name: Sico
+description: Cutelaria com fábrica na Benedita.
+description_en: Knife maker with a factory in Benedita.
+categories:
+- cozinha
+keywords:
+- facas
+- cutelaria
+made_in: Benedita
+district: Leiria
+locations:
+- label: Fábrica
+  kind: fabrica
+  address: Benedita
+  lat: 39.4245
+  lng: -8.9667
+  approx: true
+source: comunidade
+added: '2026-11-28'

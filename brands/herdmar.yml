@@ -1,0 +1,24 @@
+name: Herdmar
+description: Talheres com fábrica e showroom em Barco, Guimarães.
+description_en: Cutlery with a factory and showroom in Barco, Guimarães.
+categories:
+- cozinha
+keywords:
+- talheres
+- faqueiros
+- mesa
+made_in: Guimarães
+district: Braga
+website: https://herdmar.com
+email: online@herdmar.com
+phone: +351 253 470 080
+locations:
+- label: Fábrica e showroom
+  kind: fabrica
+  address: Barco, Guimarães
+  lat: 41.46
+  lng: -8.37
+  approx: true
+  hours: showroom mediante marcação
+source: comunidade
+added: '2026-11-28'

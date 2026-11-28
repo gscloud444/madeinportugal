@@ -1,0 +1,36 @@
+name: Mobnor
+description: Móveis com produção em Paredes e Paços de Ferreira, e atelier e showroom em Penafiel.
+description_en: Furniture made in Paredes and Paços de Ferreira, with a studio and showroom in Penafiel.
+categories:
+- moveis
+keywords:
+- sofás
+- móveis
+- estofos
+made_in: Paredes
+district: Porto
+website: https://mobnor.pt
+email: geral@mobnor.pt
+phone: +351 255 781 221
+locations:
+- label: Produção
+  kind: fabrica
+  address: Paredes
+  lat: 41.205
+  lng: -8.333
+  approx: true
+- label: Produção
+  kind: fabrica
+  address: Paços de Ferreira
+  lat: 41.276
+  lng: -8.376
+  approx: true
+- label: Atelier e showroom
+  kind: atelier
+  address: Penafiel
+  lat: 41.208
+  lng: -8.284
+  approx: true
+  hours: mediante marcação
+source: comunidade
+added: '2026-11-28'

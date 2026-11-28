@@ -1,0 +1,24 @@
+name: Ivo Cutelarias
+description: Cutelaria com fábrica e loja de fábrica em Santa Catarina. Visitas à fábrica mediante marcação.
+description_en: Knife maker with a factory and factory shop in Santa Catarina. Factory visits by appointment.
+categories:
+- cozinha
+keywords:
+- facas
+- cutelaria
+- cozinha
+made_in: Santa Catarina, Caldas da Rainha
+district: Leiria
+website: https://ivocutelarias.com
+email: ivocutelarias@ivocutelarias.com
+phone: +351 262 925 340
+locations:
+- label: Fábrica e loja de fábrica
+  kind: fabrica
+  address: Santa Catarina, Caldas da Rainha
+  lat: 39.44
+  lng: -9.039
+  approx: true
+  hours: seg–sex 8h30–12h, 13h30–18h · fábrica mediante marcação
+source: comunidade
+added: '2026-11-28'

@@ -1,18 +1,25 @@
 name: Ach. Brito
-description: Saboaria tradicional de Vila do Conde, com sabonetes e fragrâncias de inspiração clássica.
-categories: [beleza]
-keywords: [sabonetes, sabonete, creme de mãos, colónia]
+description: Saboaria com fábrica e loja de fábrica em Fajozes, Vila do Conde.
+description_en: Soap maker with a factory and factory shop in Fajozes, Vila do Conde.
+categories:
+- beleza
+keywords:
+- sabonetes
+- sabonete
+- fragrâncias
+- presentes
 made_in: Vila do Conde
 district: Porto
 website: https://achbrito.com
-online_shop: true
+email: info@achbrito.com
+phone: +351 229 289 821
 locations:
-  - label: Fábrica
-    kind: fabrica
-    address: Vila do Conde
-    lat: 41.3536
-    lng: -8.7471
+- label: Fábrica e loja de fábrica
+  kind: fabrica
+  address: Fajozes, Vila do Conde
+  lat: 41.337
+  lng: -8.7
+  approx: true
+  hours: seg–sex 9h–13h, 14h–18h
 source: comunidade
-sample: true
-added: 2026-11-27
-checked: 2026-11-27
+added: '2026-11-28'

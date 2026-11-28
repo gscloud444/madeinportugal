@@ -1,0 +1,12 @@
+name: Saju
+description: Marca portuguesa de roupa.
+description_en: Portuguese clothing brand.
+categories:
+- moda
+keywords:
+- roupa
+website: https://sajubrand.com
+online_shop: true
+unverified: true
+source: comunidade
+added: '2026-11-28'

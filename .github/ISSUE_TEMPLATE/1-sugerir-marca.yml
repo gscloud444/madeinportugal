@@ -21,6 +21,11 @@ body:
       description: Uma ou duas frases, até 280 caracteres. O que fazem?
       placeholder: "ex.: A única fábrica de lápis em Portugal."
     validations: { required: true }
+  - type: textarea
+    id: descricao-en
+    attributes:
+      label: Descrição em inglês (opcional)
+      description: Para visitantes estrangeiros. Se não souber, deixe vazio.
   - type: dropdown
     id: categorias
     attributes:
@@ -30,6 +35,9 @@ body:
       options:
         - Moda & Têxtil
         - Calçado
+        - Cozinha & Mesa
+        - Têxteis-lar
+        - Móveis & Colchões
         - Casa & Decoração
         - Beleza & Cuidado
         - Alimentação

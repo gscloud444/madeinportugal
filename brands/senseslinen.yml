@@ -1,0 +1,20 @@
+name: Senseslinen
+description: Têxteis-lar com fábrica e loja em Guimarães.
+description_en: Home textiles with a factory and shop in Guimarães.
+categories:
+- texteis
+keywords:
+- roupa de cama
+- linho
+- toalhas
+made_in: Guimarães
+district: Braga
+locations:
+- label: Fábrica e loja
+  kind: fabrica
+  address: Guimarães
+  lat: 41.4425
+  lng: -8.2918
+  approx: true
+source: comunidade
+added: '2026-11-28'

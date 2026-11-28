@@ -1,0 +1,24 @@
+name: Spal
+description: Porcelana com fábrica, loja de fábrica e outlet em Valado dos Frades.
+description_en: Porcelain with a factory, factory shop and outlet in Valado dos Frades.
+categories:
+- cozinha
+keywords:
+- porcelana
+- loiça
+- mesa
+made_in: Valado dos Frades
+district: Leiria
+website: https://spal.pt
+email: info@spal.pt
+phone: +351 262 580 400
+locations:
+- label: Loja de fábrica e outlet
+  kind: fabrica
+  address: Valado dos Frades
+  lat: 39.585
+  lng: -9.011
+  approx: true
+  hours: ter–sáb 10h–19h
+source: comunidade
+added: '2026-11-28'

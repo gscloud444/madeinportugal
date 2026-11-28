@@ -1,0 +1,24 @@
+name: Colchões Bom Repouso
+description: Colchões com fábrica, loja de fábrica e showroom em Runa, Torres Vedras.
+description_en: Mattresses with a factory, factory shop and showroom in Runa, Torres Vedras.
+categories:
+- moveis
+keywords:
+- colchões
+- almofadas
+- descanso
+made_in: Runa, Torres Vedras
+district: Lisboa
+website: https://colchoesbomrepouso.pt
+email: geral@colchoesbomrepouso.pt
+phone: +351 261 335 550
+locations:
+- label: Fábrica e loja de fábrica
+  kind: fabrica
+  address: Runa, Torres Vedras
+  lat: 39.065
+  lng: -9.228
+  approx: true
+  hours: seg–sex 8h30–12h30, 14h–18h · sáb 9h–13h
+source: comunidade
+added: '2026-11-28'

@@ -1,8 +1,23 @@
 # Configuração geral. Mudar o nome do site = mudar "title" aqui.
 title: Feito em Portugal
 tagline: Marcas portuguesas, feitas cá.
+tagline_en: Portuguese brands, made here.
 url: https://gscloud444.github.io/madeinportugal/
 repo: gscloud444/madeinportugal
+
+# Modo de teste: mostra uma faixa "versão de teste" e pede aos motores de busca para não indexar.
+# Mude para false no dia do lançamento.
+preview: true
+
+# Marcas adicionadas DEPOIS desta data levam a etiqueta "Novo" durante 30 dias.
+new_since: 2026-11-28
+
+# Formulário SEM conta (Google Forms). Ver docs/FORMULARIO-GOOGLE.md.
+# Enquanto estiver vazio, o botão "Sugerir marca" abre o formulário do GitHub.
+suggest_form: ""
+# Link CSV da folha de respostas ("Publicar na Web" → CSV). Um robô transforma cada resposta numa issue.
+form_csv: ""
+
 # Email só para pedidos de remoção/correção de quem não tem conta GitHub.
 # Use um endereço dedicado (ex.: um alias), não o seu pessoal.
 contact_email: contacto@exemplo.pt

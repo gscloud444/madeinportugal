@@ -1,0 +1,27 @@
+name: Sampedro
+description: Têxteis-lar com fábrica e loja de fábrica em Lordelo, Guimarães.
+description_en: Home textiles with a factory and factory shop in Lordelo, Guimarães.
+categories:
+- texteis
+keywords:
+- roupa de cama
+- toalhas
+- lençóis
+- edredões
+made_in: Lordelo, Guimarães
+district: Braga
+website: https://sampedro.pt
+shop_url: https://sampedro.store
+online_shop: true
+email: sampedro@sampedro.pt
+phone: +351 252 820 800
+locations:
+- label: Loja de fábrica
+  kind: fabrica
+  address: Lordelo, Guimarães
+  lat: 41.373
+  lng: -8.392
+  approx: true
+  hours: seg 10h–13h, 14h–19h · ter–sex 9h–19h · sáb 9h–13h, 14h–17h
+source: comunidade
+added: '2026-11-28'

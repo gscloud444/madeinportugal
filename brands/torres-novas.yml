@@ -1,0 +1,24 @@
+name: Torres Novas
+description: Marca histórica de atoalhados que renasceu em 2020. Trabalha com fábricas parceiras; tem duas lojas em Lisboa.
+description_en: Historic towel brand relaunched in 2020. Works with partner factories; two shops in Lisbon.
+categories:
+- texteis
+keywords:
+- toalhas
+- roupa de cama
+- atoalhados
+made_in: Lisboa
+district: Lisboa
+website: https://torresnovas.com
+email: info@torresnovas.com
+phone: +351 912 977 955
+locations:
+- label: Lojas
+  kind: loja
+  address: Lisboa
+  lat: 38.7223
+  lng: -9.1393
+  approx: true
+unverified: true
+source: comunidade
+added: '2026-11-28'

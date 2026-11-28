@@ -1,0 +1,26 @@
+name: Facas Irmãos Pires
+description: Facas e navalhas de Palaçoulo. Loja e fábrica visitáveis mediante marcação.
+description_en: Knives from Palaçoulo. Shop and factory can be visited by appointment.
+categories:
+- cozinha
+keywords:
+- facas
+- navalhas
+- cutelaria
+made_in: Palaçoulo
+district: Bragança
+website: https://facaspires.pt
+email: geral@facaspires.com
+phone:
+- +351 273 459 358
+- +351 966 548 854
+locations:
+- label: Fábrica e loja de fábrica
+  kind: fabrica
+  address: Palaçoulo, Miranda do Douro
+  lat: 41.4905
+  lng: -6.4086
+  approx: true
+  hours: seg–sex, mediante marcação
+source: comunidade
+added: '2026-11-28'

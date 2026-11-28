@@ -62,6 +62,7 @@ if (website && !/^https?:\/\//i.test(website)) website = 'https://' + website;
 const brand = Object.fromEntries(Object.entries({
   name: name.trim(),
   description: f['Descrição curta']?.replace(/\s+/g, ' ').trim(),
+  description_en: clean(f['Descrição em inglês (opcional)']?.replace(/\s+/g, ' ')),
   categories: (f['Categorias'] ?? '').split(',').map((s) => catByLabel[s.trim()]).filter(Boolean),
   keywords: (f['Produtos (palavras-chave)'] ?? '').split(/[,;\n]/).map((s) => s.trim().toLowerCase()).filter(Boolean).slice(0, 12),
   production: { 'Tudo (100% feito em Portugal)': 'full', 'A maior parte': 'mostly' }[f['Quanto é feito em Portugal?']],

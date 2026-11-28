@@ -1,0 +1,27 @@
+# Uma vez por dia: transforma respostas novas do Google Forms em issues "nova-marca".
+name: Importar sugestões do formulário
+on:
+  schedule: [{ cron: '41 7 * * *' }]
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+jobs:
+  importar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: node scripts/form-to-issues.mjs
+        env: { GITHUB_TOKEN: '${{ github.token }}' }
+      - name: Guardar progresso
+        if: always()
+        run: |
+          git add data/form-cursor.txt 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Formulário: respostas importadas"
+          git push

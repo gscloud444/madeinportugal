@@ -1,0 +1,24 @@
+name: Laskasas
+description: Móveis com fábrica na Rebordosa, Paredes, e 9 lojas pelo país, visitáveis sem marcação.
+description_en: Furniture made in Rebordosa, Paredes, with 9 shops around the country, open without appointment.
+categories:
+- moveis
+keywords:
+- móveis
+- sofás
+- mesas
+- cadeiras
+made_in: Rebordosa, Paredes
+district: Porto
+website: https://laskasas.com
+email: apoioaocliente@laskasas.com
+phone: +351 224 153 558
+locations:
+- label: Fábrica
+  kind: fabrica
+  address: Rebordosa, Paredes
+  lat: 41.227
+  lng: -8.406
+  approx: true
+source: comunidade
+added: '2026-11-28'

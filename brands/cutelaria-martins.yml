@@ -1,0 +1,24 @@
+name: Cutelaria Martins
+description: Cutelaria de Palaçoulo, com espaço museológico, loja de fábrica e showroom.
+description_en: Knife maker from Palaçoulo, with a small museum, factory shop and showroom.
+categories:
+- cozinha
+keywords:
+- facas
+- navalhas
+- cutelaria
+made_in: Palaçoulo
+district: Bragança
+website: https://cutelariamartins.com
+email: info@cutelariamartins.com
+phone: +351 273 459 128
+locations:
+- label: Fábrica, museu e loja
+  kind: fabrica
+  address: Palaçoulo, Miranda do Douro
+  lat: 41.4905
+  lng: -6.4086
+  approx: true
+  hours: seg–sex 8h–12h, 13h30–17h30
+source: comunidade
+added: '2026-11-28'

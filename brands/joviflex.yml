@@ -1,0 +1,24 @@
+name: Joviflex
+description: Colchões com fábrica, loja de fábrica e showroom em Avanca, Estarreja.
+description_en: Mattresses with a factory, factory shop and showroom in Avanca, Estarreja.
+categories:
+- moveis
+keywords:
+- colchões
+- estrados
+- descanso
+made_in: Avanca, Estarreja
+district: Aveiro
+website: https://joviflex.pt
+email: geral@joviflex.pt
+phone: +351 234 884 380
+locations:
+- label: Fábrica, loja e showroom
+  kind: fabrica
+  address: Avanca, Estarreja
+  lat: 40.807
+  lng: -8.572
+  approx: true
+  hours: seg–qui 9h–12h, 13h30–18h · sex 9h–12h
+source: comunidade
+added: '2026-11-28'
