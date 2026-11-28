@@ -7,7 +7,8 @@ description: >-                  # obrigatório, até 280 caracteres
   O que fazem, em uma ou duas frases.
 categories: [casa]               # obrigatório, ids de data/categories.yml
 keywords: [velas, sabonetes]     # produtos — ajuda a pesquisa ("pantufas", "azeite"…)
-production: full                 # full = 100% feito em PT · mostly = maioritariamente
+made: own                        # own = fábrica própria em Portugal · partner = feito em PT por fábricas parceiras
+                                 # (sem este campo = "por confirmar")
 made_in: Cidade onde é produzido # obrigatório
 district: Porto                  # obrigatório, um de data/districts.yml
 website: https://exemplo.pt      # recomendado

@@ -91,10 +91,10 @@ body:
   - type: dropdown
     id: producao
     attributes:
-      label: Quanto é feito em Portugal?
+      label: Onde são fabricados os produtos?
       options:
-        - Tudo (100% feito em Portugal)
-        - A maior parte
+        - Numa fábrica da própria marca, em Portugal
+        - Em Portugal, em fábricas de outras empresas
         - Não sei
     validations: { required: true }
   - type: input

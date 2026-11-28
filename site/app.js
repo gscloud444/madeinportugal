@@ -11,20 +11,22 @@
     pt: {
       tagline: (m) => m.tagline, about: 'Sobre', aboutHref: 'sobre.html', suggest: '+ Sugerir marca',
       search: 'Pesquisar marca, produto ou cidade', allCountry: 'Todo o país',
-      online: 'Só com loja online', near: 'Perto de mim', list: 'Lista', map: 'Mapa',
+      online: 'Só com loja online', favs: 'Favoritos', list: 'Lista', map: 'Mapa',
+      madeAll: 'Toda a produção', madeOwn: 'Fábrica própria em PT', madeAny: 'Feito em Portugal', madeUnknown: 'Por confirmar',
       mainland: 'Continente', azores: 'Açores', madeira: 'Madeira', all: 'Todas',
       emptyTitle: 'Nenhuma marca encontrada.', emptyText: 'Conhece uma que devia estar aqui?', emptyLink: 'Sugira-a',
-      count: (n) => `${n} ${n === 1 ? 'marca' : 'marcas'}`, inCat: (c) => ` em ${c}`, nearFirst: ' · mais perto primeiro',
+      count: (n) => `${n} ${n === 1 ? 'marca' : 'marcas'}`, inCat: (c) => ` em ${c}`, favsOnly: ' · só favoritos',
       new: 'Novo', sample: 'exemplo', sampleTitle: 'Dados de exemplo, por confirmar', site: 'Site', shop: 'Loja online', visit: 'Visitável',
       kinds: { loja: 'Loja', fabrica: 'Fábrica', atelier: 'Atelier', sede: 'Sede' }, place: 'Local', approx: 'aprox.',
-      madeIn: 'Produzido em', basedIn: 'Em', prod: { full: '100% feito em Portugal', mostly: 'Maioritariamente feito em Portugal' },
+      madeIn: 'Produzido em', basedIn: 'Em', made: { own: 'Fábrica própria em Portugal', partner: 'Feito em Portugal (fábricas parceiras)' },
+      madeShort: { own: 'Fábrica em PT', partner: 'Feito em PT' }, favAdd: 'Guardar nos favoritos', favDel: 'Tirar dos favoritos',
       source: 'fonte', contacts: 'Contactos', visitTitle: 'Onde visitar', phone: 'Telefone', yes: 'Sim', no: 'Não',
       seeMap: 'Ver no mapa ↗', byBrand: 'Informação indicada pela marca.', byCommunity: 'Sugerido pela comunidade.',
       checked: (d) => `Confirmado em ${d}.`, sampleNote: 'Dados de exemplo — por confirmar.', fix: 'Algo errado? Corrigir ou remover',
       unverified: 'por confirmar', unverifiedTitle: 'Ainda não confirmámos que a produção é em Portugal',
       unverifiedNote: 'Ainda não confirmámos onde é feita a produção desta marca.', help: 'Sabe mais? Ajude a completar',
       noContacts: 'Ainda sem contactos.', onlineOnly: 'Online', hours: 'Horário', approxNote: 'localização aproximada',
-      close: 'Fechar', youAreHere: 'Está aqui', noGeo: 'Não foi possível obter a sua localização.',
+      close: 'Fechar',
       preview: 'Versão de teste — o site ainda está em construção. Sugestões são bem-vindas!',
       foot1: 'Projeto comunitário, sem fins lucrativos e sem ligação a nenhuma das marcas listadas. A informação é pública e indicada pela comunidade ou pelas próprias marcas — confirme sempre no site da marca.',
       foot2: (u) => `<a href="sobre.html">Sobre &amp; regras</a> · <a href="sobre.html#privacidade">Privacidade</a> · <a href="${u}" target="_blank" rel="noopener">Corrigir ou remover uma marca</a>`,
@@ -33,20 +35,22 @@
     en: {
       tagline: (m) => m.tagline_en ?? m.tagline, about: 'About', aboutHref: 'about.html', suggest: '+ Suggest a brand',
       search: 'Search brand, product or town', allCountry: 'All of Portugal',
-      online: 'Online shop only', near: 'Near me', list: 'List', map: 'Map',
+      online: 'Online shop only', favs: 'Favourites', list: 'List', map: 'Map',
+      madeAll: 'All production', madeOwn: 'Own factory in PT', madeAny: 'Made in Portugal', madeUnknown: 'To confirm',
       mainland: 'Mainland', azores: 'Azores', madeira: 'Madeira', all: 'All',
       emptyTitle: 'No brands found.', emptyText: 'Know one that should be here?', emptyLink: 'Suggest it',
-      count: (n) => `${n} ${n === 1 ? 'brand' : 'brands'}`, inCat: (c) => ` in ${c}`, nearFirst: ' · closest first',
+      count: (n) => `${n} ${n === 1 ? 'brand' : 'brands'}`, inCat: (c) => ` in ${c}`, favsOnly: ' · favourites only',
       new: 'New', sample: 'sample', sampleTitle: 'Sample data, not yet checked', site: 'Website', shop: 'Online shop', visit: 'Visitable',
       kinds: { loja: 'Shop', fabrica: 'Factory', atelier: 'Studio', sede: 'Head office' }, place: 'Place', approx: 'approx.',
-      madeIn: 'Made in', basedIn: 'In', prod: { full: '100% made in Portugal', mostly: 'Mostly made in Portugal' },
+      madeIn: 'Made in', basedIn: 'In', made: { own: 'Own factory in Portugal', partner: 'Made in Portugal (partner factories)' },
+      madeShort: { own: 'Factory in PT', partner: 'Made in PT' }, favAdd: 'Save to favourites', favDel: 'Remove from favourites',
       source: 'source', contacts: 'Contacts', visitTitle: 'Where to visit', phone: 'Phone', yes: 'Yes', no: 'No',
       seeMap: 'View on map ↗', byBrand: 'Information provided by the brand.', byCommunity: 'Suggested by the community.',
       checked: (d) => `Checked ${d}.`, sampleNote: 'Sample data — not yet checked.', fix: 'Something wrong? Correct or remove',
       unverified: 'to confirm', unverifiedTitle: 'We have not yet confirmed it is made in Portugal',
       unverifiedNote: 'We have not yet confirmed where this brand’s products are made.', help: 'Know more? Help complete it',
       noContacts: 'No contacts yet.', onlineOnly: 'Online', hours: 'Opening hours', approxNote: 'approximate location',
-      close: 'Close', youAreHere: 'You are here', noGeo: 'Could not get your location.',
+      close: 'Close',
       preview: 'Test version — the site is still being built. Suggestions welcome!',
       foot1: 'A non-profit community project, not affiliated with any of the brands listed. Information is public and provided by the community or the brands themselves — always check the brand’s own website.',
       foot2: (u) => `<a href="about.html">About &amp; rules</a> · <a href="about.html#privacy">Privacy</a> · <a href="${u}" target="_blank" rel="noopener">Correct or remove a brand</a>`,
@@ -78,24 +82,32 @@
   const visitable = (b) => b.locations.some((l) => !l.fallback && (l.kind === 'loja' || l.hours));
   const fmtDate = (d) => new Date(d).toLocaleDateString(t.locale, { month: 'long', year: 'numeric' });
 
-  // "Perto de mim": a localização fica só no navegador — não é enviada a lado nenhum.
-  let here = null, hereMarker = null;
-  const km = (a, l) => { const R = 6371, r = Math.PI / 180, dLat = (l.lat - a.lat) * r, dLng = (l.lng - a.lng) * r;
-    return 2 * R * Math.asin(Math.sqrt(Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(l.lat * r) * Math.sin(dLng / 2) ** 2)); };
-  const dist = (b) => here && b.locations.length ? Math.min(...b.locations.map((l) => km(here, l))) : null;
+  // Favoritos: guardados só neste navegador (localStorage). Sem conta, sem servidor.
+  const favs = new Set((() => { try { return JSON.parse(store.get('favs')) ?? []; } catch { return []; } })());
+  const saveFavs = () => store.set('favs', JSON.stringify([...favs]));
+  const heart = (slug) => `<button class="fav" type="button" data-fav="${slug}" aria-pressed="${favs.has(slug)}" aria-label="${favs.has(slug) ? t.favDel : t.favAdd}" title="${favs.has(slug) ? t.favDel : t.favAdd}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.1A4.4 4.4 0 0 1 12 7.6a4.4 4.4 0 0 1 7.5 2.8c0 5.5-7.5 10.1-7.5 10.1z"/></svg></button>`;
+  function toggleFav(slug) {
+    favs.has(slug) ? favs.delete(slug) : favs.add(slug);
+    saveFavs(); update();
+    if (dlg.open) openDetail(state.marca);
+  }
 
   // ---- estado (guardado no endereço, para se poder partilhar um link filtrado) ----
-  const state = { q: '', cat: '', d: '', online: false, marca: '' };
+  const state = { q: '', cat: '', d: '', made: '', online: false, fav: false, marca: '' };
   const readHash = () => {
     const p = new URLSearchParams(location.hash.slice(1));
-    Object.assign(state, { q: p.get('q') ?? '', cat: p.get('cat') ?? '', d: p.get('d') ?? '', online: p.has('online'), marca: p.get('marca') ?? '' });
+    Object.assign(state, { q: p.get('q') ?? '', cat: p.get('cat') ?? '', d: p.get('d') ?? '', made: p.get('made') ?? '',
+      online: p.has('online'), fav: p.has('favoritos'), marca: p.get('marca') ?? '' });
   };
   const writeHash = () => {
     const p = new URLSearchParams();
     if (state.q) p.set('q', state.q);
     if (state.cat) p.set('cat', state.cat);
     if (state.d) p.set('d', state.d);
+    if (state.made) p.set('made', state.made);
     if (state.online) p.set('online', '');
+    if (state.fav) p.set('favoritos', '');
     if (state.marca) p.set('marca', state.marca);
     const h = p.toString().replace(/=(&|$)/g, '$1');
     history.replaceState(null, '', h ? '#' + h : location.pathname);
@@ -123,7 +135,8 @@
         `<button class="chip" data-cat="${c.id}"><i aria-hidden="true">${c.icon}</i>${esc(catName(c.id))} <span>${counts[c.id]}</span></button>`).join('');
     $('#district').innerHTML = `<option value="">${esc(t.allCountry)}</option>` +
       districts.filter((d) => brands.some((b) => b.district === d)).map((d) => `<option>${esc(d)}</option>`).join('');
-    hereMarker?.setTooltipContent(t.youAreHere);
+    $('#made').innerHTML = [['', t.madeAll], ['own', t.madeOwn], ['pt', t.madeAny], ['unknown', t.madeUnknown]]
+      .map(([v, l]) => `<option value="${v}">${esc(l)}</option>`).join('');
   }
   document.querySelectorAll('#suggest, .suggest-link').forEach((a) => (a.href = suggestUrl));
   document.querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', () => {
@@ -137,19 +150,8 @@
   $('#q').addEventListener('input', (e) => { state.q = e.target.value; update(); });
   $('#district').addEventListener('change', (e) => { state.d = e.target.value; update(true); });
   $('#online').addEventListener('change', (e) => { state.online = e.target.checked; update(); });
-  $('#near').addEventListener('click', () => {
-    const btn = $('#near');
-    if (here) { here = null; hereMarker?.remove(); btn.setAttribute('aria-pressed', 'false'); update(true); return; }
-    if (!navigator.geolocation) return alert(t.noGeo);
-    btn.disabled = true;
-    navigator.geolocation.getCurrentPosition((pos) => {
-      here = { lat: pos.coords.latitude, lng: pos.coords.longitude };
-      btn.disabled = false; btn.setAttribute('aria-pressed', 'true');
-      hereMarker?.remove();
-      hereMarker = L.circleMarker([here.lat, here.lng], { radius: 7, className: 'here', weight: 3 }).bindTooltip(t.youAreHere).addTo(map);
-      update(); map.setView([here.lat, here.lng], 9);
-    }, () => { btn.disabled = false; alert(t.noGeo); }, { timeout: 10000 });
-  });
+  $('#made').addEventListener('change', (e) => { state.made = e.target.value; update(true); });
+  $('#favs').addEventListener('click', () => { state.fav = !state.fav; update(true); });
 
   // ---- mapa ----
   const map = L.map('map', { zoomControl: true, attributionControl: true, minZoom: 5 }).fitBounds([[36.9, -9.6], [42.2, -6.2]]);
@@ -167,21 +169,23 @@
   const markers = new Map();
 
   // ---- render ----
+  // Produção: "own" = fábrica própria em PT · "pt" = qualquer produção confirmada em PT · "unknown" = por confirmar
+  const madeOk = (b) => !state.made || (state.made === 'own' ? b.made === 'own' : state.made === 'pt' ? Boolean(b.made) : !b.made);
   function filtered() {
     const q = norm(state.q).split(/\s+/).filter(Boolean);
     return brands.filter((b) => (!state.cat || b.categories.includes(state.cat)) && (!state.d || b.district === state.d) &&
-      (!state.online || b.online_shop) && q.every((w) => b._text.includes(w)))
-      .sort((a, b) => here ? (dist(a) ?? 1e9) - (dist(b) ?? 1e9) : 0);
+      (!state.online || b.online_shop) && (!state.fav || favs.has(b.slug)) && madeOk(b) && q.every((w) => b._text.includes(w)));
   }
 
   function card(b) {
     const web = safeUrl(b.website);
     return `<li class="card" data-slug="${b.slug}">
+      ${heart(b.slug)}
       <button class="card__main" data-open="${b.slug}">
         <span class="card__mono" aria-hidden="true">${esc(b.name.slice(0, 1))}</span>
         <span class="card__body">
-          <span class="card__name">${esc(b.name)}${isNew(b) ? ` <em class="tag tag--new">${t.new}</em>` : ''}${b.sample ? ` <em class="tag tag--sample" title="${t.sampleTitle}">${t.sample}</em>` : ''}${b.unverified ? ` <em class="tag tag--check" title="${t.unverifiedTitle}">${t.unverified}</em>` : ''}</span>
-          <span class="card__meta">${b.categories.map((c) => esc(catName(c))).join(' · ')} — ${esc(b.made_in ?? t.onlineOnly)}${here && b.locations.length ? ` · <strong>${Math.round(dist(b))} km</strong>` : ''}</span>
+          <span class="card__name">${esc(b.name)}${isNew(b) ? ` <em class="tag tag--new">${t.new}</em>` : ''}${b.sample ? ` <em class="tag tag--sample" title="${t.sampleTitle}">${t.sample}</em>` : ''}${b.made ? ` <em class="tag tag--made tag--${b.made}">${t.madeShort[b.made]}</em>` : ` <em class="tag tag--check" title="${t.unverifiedTitle}">${t.unverified}</em>`}</span>
+          <span class="card__meta">${b.categories.map((c) => esc(catName(c))).join(' · ')} — ${esc(b.made_in ?? t.onlineOnly)}</span>
           <span class="card__desc">${esc(desc(b))}</span>
         </span>
       </button>
@@ -196,11 +200,13 @@
 
   function update(fit) {
     writeHash();
-    $('#q').value = state.q; $('#district').value = state.d; $('#online').checked = state.online;
+    $('#q').value = state.q; $('#district').value = state.d; $('#made').value = state.made; $('#online').checked = state.online;
+    $('#favs').setAttribute('aria-pressed', state.fav);
+    $('#favs-n').textContent = favs.size || '';
     document.querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', c.dataset.cat === state.cat));
     const list = filtered();
     $('#count').textContent = t.count(list.length) + (state.cat ? t.inCat(catName(state.cat)) : '') +
-      (state.d ? `, ${state.d}` : '') + (here ? t.nearFirst : '');
+      (state.d ? `, ${state.d}` : '') + (state.fav ? t.favsOnly : '');
     $('#cards').innerHTML = list.map(card).join('');
     $('#empty').hidden = list.length > 0;
 
@@ -225,7 +231,10 @@
     document.querySelectorAll('.pin--hot').forEach((p) => p.classList.remove('pin--hot'));
     (markers.get(s) ?? []).forEach((m) => { m.getElement()?.classList.add('pin--hot'); m.bringToFront(); });
   });
-  $('#cards').addEventListener('click', (e) => { const b = e.target.closest('[data-open]'); if (b) openDetail(b.dataset.open); });
+  $('#cards').addEventListener('click', (e) => {
+    const f = e.target.closest('[data-fav]'); if (f) return toggleFav(f.dataset.fav);
+    const b = e.target.closest('[data-open]'); if (b) openDetail(b.dataset.open);
+  });
 
   // ---- ficha detalhada ----
   const dlg = $('#detail');
@@ -254,12 +263,13 @@
     const ev = safeUrl(b.evidence);
     dlg.innerHTML = `<article class="detail">
       <button class="detail__close" aria-label="${t.close}">×</button>
+      <div class="detail__fav">${heart(b.slug)}</div>
       <p class="detail__cats">${b.categories.map((c) => `<a href="#cat=${c}" data-cat="${c}">${cat[c]?.icon} ${esc(catName(c))}</a>`).join('')}</p>
       <h2 id="d-name">${esc(b.name)}</h2>
       ${b.made_in ? `<p class="detail__made">${b.categories.includes('lojas') ? t.basedIn : t.madeIn} <strong>${esc(b.made_in)}</strong> · ${esc(b.district)}</p>` : ''}
-      ${b.production ? `<p class="detail__prod detail__prod--${b.production}">${t.prod[b.production]}${ev ? ` · <a href="${esc(ev)}" target="_blank" rel="noopener">${t.source}</a>` : ''}</p>` : ''}
+      ${b.made ? `<p class="detail__prod detail__prod--${b.made}">${t.made[b.made]}${ev ? ` · <a href="${esc(ev)}" target="_blank" rel="noopener">${t.source}</a>` : ''}</p>` : ''}
       <p>${esc(desc(b))}</p>
-      ${b.unverified ? `<p class="detail__note">${t.unverifiedNote} <a href="${fixUrl(b)}" target="_blank" rel="noopener">${t.help}</a></p>` : ''}
+      ${!b.made ? `<p class="detail__note">${t.unverifiedNote} <a href="${fixUrl(b)}" target="_blank" rel="noopener">${t.help}</a></p>` : ''}
       <h3>${t.contacts}</h3>${contacts ? `<ul class="kv">${contacts}</ul>` : `<p>${t.noContacts} <a href="${fixUrl(b)}" target="_blank" rel="noopener">${t.help}</a></p>`}
       ${locs ? `<h3>${t.visitTitle}</h3><ul class="locs">${locs}</ul>` : ''}
       <p class="detail__foot">
@@ -272,6 +282,7 @@
     if (!dlg.open) dlg.showModal();
   }
   dlg.addEventListener('click', (e) => {
+    const f = e.target.closest('[data-fav]'); if (f) return toggleFav(f.dataset.fav);
     const c = e.target.closest('[data-cat]');
     if (c) { e.preventDefault(); state.cat = c.dataset.cat; dlg.close(); update(); return; }
     if (e.target === dlg || e.target.closest('.detail__close')) dlg.close();
@@ -290,7 +301,7 @@
 
   readHash();
   applyLang();
-  update(Boolean(state.d || state.cat || state.q));
+  update(Boolean(state.d || state.cat || state.q || state.made || state.fav));
   if (state.marca) openDetail(state.marca);
-  window.addEventListener('hashchange', () => { readHash(); update(); });
+  window.addEventListener('hashchange', () => { readHash(); update(); if (state.marca) openDetail(state.marca); });
 })();

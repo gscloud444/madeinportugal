@@ -13,7 +13,7 @@ export const districts = () => readYaml('data/districts.yml');
 
 const KEYS = new Set(['name', 'description', 'categories', 'made_in', 'district', 'website',
   'online_shop', 'instagram', 'facebook', 'email', 'phone', 'locations', 'source', 'sample',
-  'added', 'checked', 'issue', 'keywords', 'production', 'evidence', 'description_en', 'shop_url', 'unverified']);
+  'added', 'checked', 'issue', 'keywords', 'made', 'evidence', 'description_en', 'shop_url']);
 const LOC_KEYS = new Set(['label', 'kind', 'address', 'lat', 'lng', 'approx', 'hours']);
 const KINDS = ['loja', 'fabrica', 'atelier', 'sede'];
 
@@ -42,7 +42,7 @@ export function validate(b, slug, ctx) {
   }
   if (b?.shop_url && !isUrl(b.shop_url)) e.push('"shop_url" tem de começar por https://');
   if (b?.phone && !(typeof b.phone === 'string' || (Array.isArray(b.phone) && b.phone.every((p) => typeof p === 'string')))) e.push('"phone" deve ser texto ou lista');
-  if (b?.production && !['full', 'mostly'].includes(b.production)) e.push('"production" deve ser "full" (100% PT) ou "mostly" (maioritariamente)');
+  if (b?.made && !['own', 'partner'].includes(b.made)) e.push('"made" deve ser "own" (fábrica própria em PT) ou "partner" (fábricas parceiras em PT); sem o campo = por confirmar');
   if (b?.evidence && !isUrl(b.evidence)) e.push('"evidence" tem de ser um link https://');
   if (b?.keywords && (!Array.isArray(b.keywords) || b.keywords.some((k) => typeof k !== 'string'))) e.push('"keywords" deve ser uma lista de palavras');
   if (b?.website && !isUrl(b.website)) e.push('"website" tem de começar por https://');

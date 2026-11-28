@@ -50,10 +50,11 @@
       <select id="district" aria-label="Distrito">
         <option value="" data-t="allCountry">Todo o país</option>
       </select>
+      <select id="made" aria-label="Produção / Production"></select>
       <label class="toggle"><input type="checkbox" id="online"> <span data-t="online">Só com loja online</span></label>
-      <button class="near" id="near" type="button" aria-pressed="false">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="7"/></svg>
-        <span data-t="near">Perto de mim</span>
+      <button class="favbtn" id="favs" type="button" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.1A4.4 4.4 0 0 1 12 7.6a4.4 4.4 0 0 1 7.5 2.8c0 5.5-7.5 10.1-7.5 10.1z"/></svg>
+        <span data-t="favs">Favoritos</span> <span class="favbtn__n" id="favs-n"></span>
       </button>
     </div>
     <div class="chips" id="chips" role="group" aria-label="Categorias"></div>

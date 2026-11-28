@@ -23,9 +23,9 @@ Felgueiras
 
 Porto
 
-### Quanto é feito em Portugal?
+### Onde são fabricados os produtos?
 
-Tudo (100% feito em Portugal)
+Numa fábrica da própria marca, em Portugal
 
 ### Onde se confirma que é feito em Portugal?
 

@@ -5,7 +5,7 @@
 - [ ] The brand says it **produces** in Portugal. Look for "fabricado em", "produção própria", factory photos, or "Made in Portugal" on the product.
 - [ ] Contacts are business contacts (geral@, loja@, company phone), not a private person's details.
 - [ ] Description is neutral and not an ad ("the best…", prices, discount codes).
-- [ ] If "Quanto é feito em Portugal?" says *Tudo*, the source link should back it up. If it doesn't, edit the issue to *A maior parte* before approving.
+- [ ] "Onde são fabricados os produtos?": if it says *the brand's own factory*, the source link should back it up. If nobody knows, approve anyway; the brand shows as **por confirmar** until someone confirms it. If it turns out the products are made abroad, don't list the brand (or remove it).
 
 If the brand submitted the form itself (relationship: *Sou da marca*), the file gets `source: marca` and the site shows "Informação indicada pela marca".
 

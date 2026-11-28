@@ -28,8 +28,8 @@ function criarFormulario() {
   form.addListItem().setTitle('Distrito / Região').setRequired(true).setChoiceValues([
     'Aveiro', 'Beja', 'Braga', 'Bragança', 'Castelo Branco', 'Coimbra', 'Évora', 'Faro', 'Guarda', 'Leiria', 'Lisboa',
     'Portalegre', 'Porto', 'Santarém', 'Setúbal', 'Viana do Castelo', 'Vila Real', 'Viseu', 'Açores', 'Madeira']);
-  form.addMultipleChoiceItem().setTitle('Quanto é feito em Portugal?').setRequired(true)
-    .setChoiceValues(['Tudo (100% feito em Portugal)', 'A maior parte', 'Não sei']);
+  form.addMultipleChoiceItem().setTitle('Onde são fabricados os produtos?').setRequired(true)
+    .setChoiceValues(['Numa fábrica da própria marca, em Portugal', 'Em Portugal, em fábricas de outras empresas', 'Não sei']);
   form.addTextItem().setTitle('Onde se confirma que é feito em Portugal?').setHelpText('Link para a página da marca, rótulo, artigo… Acelera muito a aprovação.');
   form.addTextItem().setTitle('Website');
   form.addMultipleChoiceItem().setTitle('Vende online?').setRequired(true).setChoiceValues(['Sim', 'Não', 'Não sei']);

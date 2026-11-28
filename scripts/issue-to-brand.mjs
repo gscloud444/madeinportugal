@@ -65,7 +65,7 @@ const brand = Object.fromEntries(Object.entries({
   description_en: clean(f['Descrição em inglês (opcional)']?.replace(/\s+/g, ' ')),
   categories: (f['Categorias'] ?? '').split(',').map((s) => catByLabel[s.trim()]).filter(Boolean),
   keywords: (f['Produtos (palavras-chave)'] ?? '').split(/[,;\n]/).map((s) => s.trim().toLowerCase()).filter(Boolean).slice(0, 12),
-  production: { 'Tudo (100% feito em Portugal)': 'full', 'A maior parte': 'mostly' }[f['Quanto é feito em Portugal?']],
+  made: { 'Numa fábrica da própria marca, em Portugal': 'own', 'Em Portugal, em fábricas de outras empresas': 'partner' }[f['Onde são fabricados os produtos?']],
   made_in: clean(f['Onde é produzido?']),
   district,
   website,
