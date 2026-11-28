@@ -26,7 +26,15 @@
       </a>
       <nav class="top__nav">
         <a id="about" href="sobre.html" data-t="about">Sobre</a>
-        <button class="lang" id="lang" type="button">EN</button>
+        <div class="langpick">
+          <button class="langpick__btn" id="lang" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Língua / Language">
+            <img class="flag" id="lang-flag" src="assets/flag-pt.svg" alt=""><span class="langpick__name" id="lang-name">Português</span><svg class="langpick__chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg>
+          </button>
+          <div class="langpick__menu" hidden>
+            <button type="button" data-lang="pt"><img class="flag" src="assets/flag-pt.svg" alt="">Português</button>
+            <button type="button" data-lang="en"><img class="flag" src="assets/flag-gb.svg" alt="">English</button>
+          </div>
+        </div>
         <a class="btn btn--primary" id="suggest" href="#" target="_blank" rel="noopener" data-t="suggest">+ Sugerir marca</a>
       </nav>
     </div>
@@ -37,7 +45,7 @@
       <label class="search">
         <span class="sr-only">Pesquisar</span>
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
-        <input id="q" type="search" placeholder="Pesquisar marca, produto ou cidade — ex.: pantufas, azeite, Braga" autocomplete="off">
+        <input id="q" type="search" placeholder="Pesquisar marca, produto ou cidade" autocomplete="off">
       </label>
       <select id="district" aria-label="Distrito">
         <option value="" data-t="allCountry">Todo o país</option>
@@ -83,6 +91,7 @@
   <dialog id="detail" aria-labelledby="d-name"></dialog>
 
   <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="langpick.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

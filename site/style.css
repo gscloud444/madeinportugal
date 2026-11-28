@@ -58,8 +58,16 @@ button, input, select { font: inherit; color: inherit; }
 .btn--primary { background: var(--azul); color: var(--surface); }
 .btn--primary:hover { filter: brightness(1.1); }
 
-.lang { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 7px 11px; font-size: 13px; font-weight: 700; cursor: pointer; letter-spacing: .04em; }
-.lang:hover { border-color: var(--azul); }
+.langpick { position: relative; }
+.langpick__btn { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 7px 12px; font-size: 14px; cursor: pointer; }
+.langpick__btn:hover, .langpick__btn[aria-expanded="true"] { border-color: var(--azul); }
+.langpick__chev { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+.flag { width: 20px; height: 14px; border-radius: 2px; object-fit: cover; box-shadow: 0 0 0 1px rgb(0 0 0 / .12); flex: none; }
+.langpick__menu { position: absolute; right: 0; top: calc(100% + 6px); z-index: 1000; min-width: 160px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 6px; box-shadow: 0 12px 32px rgb(0 0 0 / .14); display: grid; }
+.langpick__menu[hidden] { display: none; }
+.langpick__menu a, .langpick__menu button { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 8px; border: 0; background: none; font-size: 15px; color: var(--ink); text-decoration: none; text-align: left; cursor: pointer; }
+.langpick__menu a:hover, .langpick__menu button:hover, .langpick__menu :focus-visible { background: var(--azul-soft); outline: none; }
+.langpick__menu [aria-current="true"] { font-weight: 600; }
 .preview { margin: 0; padding: 8px 16px; text-align: center; font-size: 14px; background: var(--amarelo); color: #1c2230; }
 
 /* ---------- filtros ---------- */
@@ -166,6 +174,8 @@ dialog::backdrop { background: rgb(18 21 28 / .5); }
   .top__inner { padding: 12px 16px; }
   .brand small, .top__nav > a:not(.btn) { display: none; }
   .top__nav { gap: 8px; }
+  .langpick__btn { padding: 9px 10px; gap: 6px; }
+  .langpick__name { display: none; }  /* no telemóvel: só a bandeira; o menu mostra o nome completo */
   .btn { padding: 8px 12px; font-size: 14px; }
   .brand strong { font-size: 19px; }
   .filters { padding: 12px 16px 4px; }

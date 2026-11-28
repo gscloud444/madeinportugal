@@ -10,7 +10,7 @@
   const T = {
     pt: {
       tagline: (m) => m.tagline, about: 'Sobre', aboutHref: 'sobre.html', suggest: '+ Sugerir marca',
-      search: 'Pesquisar marca, produto ou cidade — ex.: pantufas, azeite, Braga', allCountry: 'Todo o país',
+      search: 'Pesquisar marca, produto ou cidade', allCountry: 'Todo o país',
       online: 'Só com loja online', near: 'Perto de mim', list: 'Lista', map: 'Mapa',
       mainland: 'Continente', azores: 'Açores', madeira: 'Madeira', all: 'Todas',
       emptyTitle: 'Nenhuma marca encontrada.', emptyText: 'Conhece uma que devia estar aqui?', emptyLink: 'Sugira-a',
@@ -32,7 +32,7 @@
     },
     en: {
       tagline: (m) => m.tagline_en ?? m.tagline, about: 'About', aboutHref: 'about.html', suggest: '+ Suggest a brand',
-      search: 'Search brand, product or town — e.g. slippers, olive oil, Braga', allCountry: 'All of Portugal',
+      search: 'Search brand, product or town', allCountry: 'All of Portugal',
       online: 'Online shop only', near: 'Near me', list: 'List', map: 'Map',
       mainland: 'Mainland', azores: 'Azores', madeira: 'Madeira', all: 'All',
       emptyTitle: 'No brands found.', emptyText: 'Know one that should be here?', emptyLink: 'Suggest it',
@@ -112,8 +112,9 @@
     });
     $('#q').placeholder = t.search;
     $('#about').href = t.aboutHref;
-    $('#lang').textContent = lang === 'pt' ? 'EN' : 'PT';
-    $('#lang').setAttribute('aria-label', lang === 'pt' ? 'Switch to English' : 'Mudar para português');
+    $('#lang-flag').src = `assets/flag-${lang === 'pt' ? 'pt' : 'gb'}.svg`;
+    $('#lang-name').textContent = lang === 'pt' ? 'Português' : 'English';
+    document.querySelectorAll('[data-lang]').forEach((b) => b.setAttribute('aria-current', b.dataset.lang === lang));
     $('#foot1').textContent = t.foot1;
     $('#foot2').innerHTML = t.foot2(fixUrl()) + ' · CC BY 4.0 · © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
     $('#preview').hidden = !meta.preview; $('#preview').textContent = t.preview;
@@ -125,11 +126,12 @@
     hereMarker?.setTooltipContent(t.youAreHere);
   }
   document.querySelectorAll('#suggest, .suggest-link').forEach((a) => (a.href = suggestUrl));
-  $('#lang').addEventListener('click', () => {
-    lang = lang === 'pt' ? 'en' : 'pt'; store.set('lang', lang);
+  document.querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', () => {
+    if (b.dataset.lang === lang) return;
+    lang = b.dataset.lang; store.set('lang', lang);
     applyLang(); update();
     if (dlg.open) openDetail(state.marca);
-  });
+  }));
 
   $('#chips').addEventListener('click', (e) => { const b = e.target.closest('.chip'); if (b) { state.cat = b.dataset.cat; update(); } });
   $('#q').addEventListener('input', (e) => { state.q = e.target.value; update(); });

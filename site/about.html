@@ -13,7 +13,15 @@
     <div class="top__inner">
       <a class="brand" href="./"><span class="brand__tile" aria-hidden="true"></span>
         <span><strong>{{title}}</strong><small>{{tagline_en}}</small></span></a>
-      <nav class="top__nav"><a href="./">← Directory</a><a class="lang" href="sobre.html" aria-label="Versão portuguesa">PT</a></nav>
+      <nav class="top__nav"><a href="./">← Directory</a><div class="langpick">
+          <button class="langpick__btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Língua / Language">
+            <img class="flag" src="assets/flag-gb.svg" alt=""><span class="langpick__name">English</span><svg class="langpick__chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg>
+          </button>
+          <div class="langpick__menu" hidden>
+            <a href="sobre.html"><img class="flag" src="assets/flag-pt.svg" alt="">Português</a>
+            <a href="about.html" aria-current="true"><img class="flag" src="assets/flag-gb.svg" alt="">English</a>
+          </div>
+        </div></nav>
     </div>
   </header>
   <main class="prose">
@@ -64,6 +72,7 @@
       The map uses data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> and the <a href="https://leafletjs.com">Leaflet</a> library.</p>
   </main>
   <footer class="foot"><p><a href="./">Back to the directory</a></p></footer>
+  <script src="langpick.js"></script>
   <script src="about.js"></script>
 </body>
 </html>
