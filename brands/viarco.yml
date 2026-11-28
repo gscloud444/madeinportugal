@@ -1,0 +1,17 @@
+name: Viarco
+description: A única fábrica de lápis em Portugal, com lápis de grafite, cor e materiais de desenho.
+categories: [papelaria]
+keywords: [lápis, grafite, desenho, material escolar]
+made_in: São João da Madeira
+district: Aveiro
+website: https://viarco.pt
+online_shop: true
+locations:
+  - label: Fábrica (visitas guiadas)
+    kind: fabrica
+    lat: 40.8960
+    lng: -8.4950
+source: comunidade
+sample: true
+added: 2026-11-27
+checked: 2026-11-27

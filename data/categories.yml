@@ -1,0 +1,46 @@
+# Lista fixa de categorias. Para adicionar uma, acrescente aqui e no formulário
+# .github/ISSUE_TEMPLATE/1-sugerir-marca.yml (campo "categorias").
+- id: moda
+  pt: Moda & Têxtil
+  en: Fashion & Textiles
+  icon: "🧵"
+- id: calcado
+  pt: Calçado
+  en: Footwear
+  icon: "👟"
+- id: casa
+  pt: Casa & Decoração
+  en: Home & Decor
+  icon: "🏺"
+- id: beleza
+  pt: Beleza & Cuidado
+  en: Beauty & Care
+  icon: "🧼"
+- id: alimentacao
+  pt: Alimentação
+  en: Food
+  icon: "🐟"
+- id: bebidas
+  pt: Bebidas
+  en: Drinks
+  icon: "🍷"
+- id: papelaria
+  pt: Papelaria & Arte
+  en: Stationery & Art
+  icon: "✏️"
+- id: desporto
+  pt: Desporto & Mobilidade
+  en: Sport & Mobility
+  icon: "🚲"
+- id: criancas
+  pt: Crianças
+  en: Kids
+  icon: "🧸"
+- id: lojas
+  pt: Lojas multimarca
+  en: Multi-brand shops
+  icon: "🛍️"
+- id: outros
+  pt: Outros
+  en: Other
+  icon: "📦"

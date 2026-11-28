@@ -1,0 +1,27 @@
+# Modelo de ficha de marca. Ficheiros começados por "_" são ignorados.
+# Normalmente NÃO precisa de escrever isto à mão: o formulário no GitHub
+# gera o ficheiro automaticamente quando aplica a etiqueta "aprovado".
+
+name: Nome da Marca              # obrigatório
+description: >-                  # obrigatório, até 280 caracteres
+  O que fazem, em uma ou duas frases.
+categories: [casa]               # obrigatório, ids de data/categories.yml
+keywords: [velas, sabonetes]     # produtos — ajuda a pesquisa ("pantufas", "azeite"…)
+production: full                 # full = 100% feito em PT · mostly = maioritariamente
+made_in: Cidade onde é produzido # obrigatório
+district: Porto                  # obrigatório, um de data/districts.yml
+website: https://exemplo.pt      # recomendado
+online_shop: true                # vende online?
+instagram: exemplo               # sem @
+email: geral@exemplo.pt          # só contactos PÚBLICOS da empresa
+phone: "+351 220 000 000"
+evidence: https://exemplo.pt/sobre  # onde a marca diz que produz em Portugal
+locations:                       # lojas / fábricas visitáveis (opcional)
+  - label: Loja do Porto
+    kind: loja                   # loja | fabrica | atelier | sede
+    address: Rua Exemplo 1, 4000-000 Porto
+    lat: 41.15
+    lng: -8.61
+source: comunidade               # marca | comunidade
+added: 2026-11-27                # quando entrou
+checked: 2026-11-27              # última vez que alguém confirmou os dados

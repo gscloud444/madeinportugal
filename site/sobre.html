@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sobre — {{title}}</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top__inner">
+      <a class="brand" href="./"><span class="brand__tile" aria-hidden="true"></span>
+        <span><strong>{{title}}</strong><small>{{tagline}}</small></span></a>
+      <nav class="top__nav"><a href="./">← Diretório</a></nav>
+    </div>
+  </header>
+  <main class="prose">
+    <h1>Sobre</h1>
+    <p class="lead">Um diretório comunitário, gratuito e sem fins lucrativos para dar a conhecer marcas portuguesas que produzem em Portugal.</p>
+    <p>Não há publicidade, links de afiliado, nem pagamentos para aparecer. Nenhuma marca paga ou é favorecida, e o projeto não tem ligação a nenhuma delas.</p>
+
+    <h2 id="regras">Que marcas entram</h2>
+    <ul>
+      <li>Marca de origem portuguesa <strong>com produção em Portugal</strong> (no todo ou na maior parte).</li>
+      <li>Tem pelo menos um contacto público (site, Instagram, email ou telefone comercial).</li>
+      <li>Está ativa — vende hoje, online ou em loja.</li>
+      <li>Revendedores que só importam e produtos apenas "desenhados em Portugal" ficam de fora.</li>
+    </ul>
+    <p>"Feito em Portugal" aqui significa <em>indicado pela marca ou pela comunidade</em>. Não é um selo nem uma certificação oficial — confirme sempre junto da marca.</p>
+
+    <h2 id="sugerir">Como sugerir uma marca</h2>
+    <ol class="steps">
+      <li>Abra o <a id="suggest2" href="#">formulário de sugestão</a> (precisa de uma conta GitHub gratuita).</li>
+      <li>Preencha os campos — leva 2 minutos.</li>
+      <li>A sugestão é revista. Se for aprovada, aparece no site automaticamente.</li>
+    </ol>
+    <p>Sugestões por email, mensagem ou comentário não são processadas — o formulário garante que todas têm a mesma informação.</p>
+
+    <h2 id="remover">É de uma marca listada?</h2>
+    <p>Pode pedir para corrigir ou remover a sua marca a qualquer momento através do <a id="fix2" href="#">formulário de correção</a>,
+      ou por email para <a id="mail" href="#"></a>. Pedidos de remoção feitos pela própria marca são atendidos sem perguntas.</p>
+    <p>Os nomes e marcas registadas pertencem aos respetivos titulares e são usados apenas para identificar as marcas. Não usamos logótipos nem fotografias sem autorização.</p>
+
+    <h2 id="privacidade">Privacidade</h2>
+    <ul>
+      <li><strong>Sem cookies, sem estatísticas, sem rastreamento.</strong> O site não guarda nada no seu navegador.</li>
+      <li>O botão <strong>"Perto de mim"</strong> pede a sua localização ao navegador só para ordenar a lista por distância. Fica no seu dispositivo — não é enviada nem guardada.</li>
+      <li>O site está alojado no GitHub Pages (GitHub, Inc.), que regista o endereço IP dos visitantes por motivos de segurança — ver a <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement">declaração de privacidade do GitHub</a>.</li>
+      <li>O mapa carrega imagens dos servidores da OpenStreetMap Foundation, que recebem o seu IP — ver a <a href="https://osmfoundation.org/wiki/Privacy_Policy">política de privacidade da OSMF</a>.</li>
+      <li>Só publicamos informação comercial pública das empresas. Se um contacto listado identifica uma pessoa (ex.: um empresário em nome individual) e quer que seja retirado, peça a remoção como acima.</li>
+      <li>Quem sugere uma marca fá-lo publicamente no GitHub, com a sua conta, de acordo com as regras do GitHub.</li>
+    </ul>
+
+    <h2>Quer ajudar?</h2>
+    <p>Procuramos ajuda com o <strong>design</strong> do site. Se é designer, <a id="design2" href="#">envie uma proposta</a> — não precisa de programar.</p>
+
+    <h2>Licença</h2>
+    <p>Os dados do diretório estão disponíveis sob <a href="https://creativecommons.org/licenses/by/4.0/deed.pt">CC BY 4.0</a> e o código sob licença MIT.
+      O mapa usa dados © <a href="https://www.openstreetmap.org/copyright">contribuidores OpenStreetMap</a> e a biblioteca <a href="https://leafletjs.com">Leaflet</a>.</p>
+  </main>
+  <footer class="foot"><p><a href="./">Voltar ao diretório</a></p></footer>
+  <script>
+    fetch('data/brands.json').then((r) => r.json()).then(({ meta }) => {
+      const repo = 'https://github.com/' + meta.repo;
+      document.getElementById('suggest2').href = repo + '/issues/new?template=1-sugerir-marca.yml';
+      document.getElementById('design2').href = repo + '/issues/new?template=3-design.yml';
+      document.getElementById('fix2').href = repo + '/issues/new?template=2-corrigir-ou-remover.yml';
+      const m = document.getElementById('mail'); m.href = 'mailto:' + meta.contact_email; m.textContent = meta.contact_email;
+    });
+  </script>
+</body>
+</html>

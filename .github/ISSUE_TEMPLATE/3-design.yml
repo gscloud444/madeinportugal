@@ -1,0 +1,28 @@
+name: "🎨 Proposta de design"
+description: Ideias visuais — logótipo, cores, layout, ícones. Não precisa de saber programar.
+title: "Design: "
+labels: ["design"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudar! Pode arrastar imagens (PNG/JPG) diretamente para as caixas abaixo, ou colar um link do Figma/Canva/Penpot.
+        Ao enviar, aceita que o design seja usado no projeto sob licença livre (CC BY 4.0) e com crédito na página "Sobre".
+  - type: dropdown
+    id: area
+    attributes:
+      label: Sobre o quê?
+      multiple: true
+      options: [Logótipo / nome, Cores e tipografia, Página principal, Ficha da marca, Mapa, Telemóvel, Ícones das categorias, Outro]
+    validations: { required: true }
+  - type: textarea
+    id: proposta
+    attributes:
+      label: A proposta
+      description: Imagens, link do Figma, ou uma descrição.
+    validations: { required: true }
+  - type: input
+    id: credito
+    attributes:
+      label: Como quer ser creditado/a?
+      description: Nome, @ do Reddit, site… (ou deixe vazio para anónimo)

@@ -1,0 +1,5 @@
+node_modules/
+dist/
+issue-error.md
+.DS_Store
+link-report.md

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}} — diretório de marcas portuguesas</title>
+  <meta name="description" content="Diretório comunitário e sem fins lucrativos de marcas portuguesas com produção em Portugal. Pesquise por categoria ou no mapa.">
+  <!-- pré-visualização ao partilhar no Reddit, WhatsApp, etc. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{title}} — marcas portuguesas, feitas cá">
+  <meta property="og:description" content="Diretório gratuito e comunitário de marcas que produzem em Portugal. Pesquise por categoria ou no mapa.">
+  <meta property="og:image" content="{{url}}assets/og.png">
+  <meta property="og:url" content="{{url}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top__inner">
+      <a class="brand" href="./">
+        <span class="brand__tile" aria-hidden="true"></span>
+        <span><strong>{{title}}</strong><small>{{tagline}}</small></span>
+      </a>
+      <nav class="top__nav">
+        <a href="sobre.html">Sobre</a>
+        <a class="btn btn--primary" id="suggest" href="#" target="_blank" rel="noopener">+ Sugerir marca</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="filters" aria-label="Filtros">
+    <div class="filters__row">
+      <label class="search">
+        <span class="sr-only">Pesquisar</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <input id="q" type="search" placeholder="Pesquisar marca, produto ou cidade — ex.: pantufas, azeite, Braga" autocomplete="off">
+      </label>
+      <select id="district" aria-label="Distrito">
+        <option value="">Todo o país</option>
+      </select>
+      <label class="toggle"><input type="checkbox" id="online"> Só com loja online</label>
+      <button class="near" id="near" type="button" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="7"/></svg>
+        Perto de mim
+      </button>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Categorias"></div>
+  </section>
+
+  <div class="viewtabs" role="tablist">
+    <button role="tab" data-view="list" aria-selected="true">Lista</button>
+    <button role="tab" data-view="map" aria-selected="false">Mapa</button>
+  </div>
+
+  <main class="layout" data-view="list">
+    <section class="results" aria-live="polite">
+      <p class="results__count" id="count"></p>
+      <ul class="cards" id="cards"></ul>
+      <div class="empty" id="empty" hidden>
+        <p><strong>Nenhuma marca encontrada.</strong></p>
+        <p>Conhece uma que devia estar aqui? <a class="suggest-link" href="#" target="_blank" rel="noopener">Sugira-a</a>.</p>
+      </div>
+    </section>
+    <section class="mapwrap" aria-label="Mapa">
+      <div id="map"></div>
+      <div class="regions" role="group" aria-label="Ir para">
+        <button data-region="continente">Continente</button>
+        <button data-region="acores">Açores</button>
+        <button data-region="madeira">Madeira</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Projeto comunitário, sem fins lucrativos e sem ligação a nenhuma das marcas listadas.
+      A informação é pública e indicada pela comunidade ou pelas próprias marcas — confirme sempre no site da marca.</p>
+    <p><a href="sobre.html">Sobre & regras</a> · <a href="sobre.html#privacidade">Privacidade</a> ·
+      <a id="fix" href="#" target="_blank" rel="noopener">Corrigir ou remover uma marca</a> ·
+      Dados <a href="https://creativecommons.org/licenses/by/4.0/deed.pt">CC BY 4.0</a> ·
+      Mapa © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></p>
+  </footer>
+
+  <dialog id="detail" aria-labelledby="d-name"></dialog>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

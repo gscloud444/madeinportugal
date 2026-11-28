@@ -1,0 +1,18 @@
+name: A Vida Portuguesa
+description: Lojas que reúnem produtos portugueses de marcas históricas — de sabonetes a conservas, loiça e brinquedos.
+categories: [lojas]
+keywords: [presentes, loja, produtos portugueses, souvenirs]
+made_in: Lisboa
+district: Lisboa
+website: https://avidaportuguesa.com
+online_shop: true
+locations:
+  - label: Chiado
+    kind: loja
+    address: Rua Anchieta 11, Lisboa
+    lat: 38.7101
+    lng: -9.1420
+source: comunidade
+sample: true
+added: 2026-11-27
+checked: 2026-11-27

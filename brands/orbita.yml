@@ -1,0 +1,17 @@
+name: Órbita
+description: Bicicletas fabricadas em Águeda, a capital portuguesa das duas rodas.
+categories: [desporto]
+keywords: [bicicletas, bicicleta, ciclismo]
+made_in: Águeda
+district: Aveiro
+website: https://orbita.pt
+online_shop: false
+locations:
+  - label: Águeda
+    kind: fabrica
+    lat: 40.5744
+    lng: -8.4481
+source: comunidade
+sample: true
+added: 2026-11-27
+checked: 2026-11-27

@@ -1,0 +1,16 @@
+# Verifica todas as fichas em cada pull request (ex.: alguém edita um ficheiro à mão).
+name: Validar fichas
+on:
+  pull_request:
+    paths: ['brands/**', 'data/**', 'scripts/**']
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run check

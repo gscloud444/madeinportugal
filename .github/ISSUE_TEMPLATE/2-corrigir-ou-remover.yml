@@ -1,0 +1,25 @@
+name: "✏️ Corrigir ou remover uma marca"
+description: Dados errados, loja fechada, ou é a marca e quer sair do diretório.
+title: "Correção: "
+labels: ["correcao"]
+body:
+  - type: input
+    id: marca
+    attributes:
+      label: Marca
+    validations: { required: true }
+  - type: dropdown
+    id: pedido
+    attributes:
+      label: O que pretende?
+      options:
+        - Corrigir informação
+        - Remover a marca (sou da marca)
+        - Remover a marca (já não produz em Portugal / fechou)
+    validations: { required: true }
+  - type: textarea
+    id: detalhes
+    attributes:
+      label: Detalhes
+      description: O que está errado e qual a informação correta.
+    validations: { required: true }

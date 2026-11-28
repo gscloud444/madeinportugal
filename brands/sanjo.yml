@@ -1,0 +1,17 @@
+name: Sanjo
+description: Sapatilhas de lona com história, nascidas em São João da Madeira.
+categories: [calcado]
+keywords: [sapatilhas, ténis, sneakers, sapatos]
+made_in: São João da Madeira
+district: Aveiro
+website: https://sanjo.pt
+online_shop: true
+locations:
+  - label: São João da Madeira
+    kind: sede
+    lat: 40.8936
+    lng: -8.4906
+source: comunidade
+sample: true
+added: 2026-11-27
+checked: 2026-11-27

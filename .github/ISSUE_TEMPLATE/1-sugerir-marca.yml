@@ -1,0 +1,151 @@
+name: "➕ Sugerir uma marca"
+description: Adicione uma marca portuguesa com produção em Portugal.
+title: "Nova marca: "
+labels: ["nova-marca"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado! Preencha só com **informação pública** da marca (site, redes sociais, contactos comerciais).
+        Não inclua dados pessoais de particulares. A sugestão é revista antes de aparecer no site.
+  - type: input
+    id: nome
+    attributes:
+      label: Nome da marca
+      placeholder: "ex.: Viarco"
+    validations: { required: true }
+  - type: textarea
+    id: descricao
+    attributes:
+      label: Descrição curta
+      description: Uma ou duas frases, até 280 caracteres. O que fazem?
+      placeholder: "ex.: A única fábrica de lápis em Portugal."
+    validations: { required: true }
+  - type: dropdown
+    id: categorias
+    attributes:
+      label: Categorias
+      description: Escolha uma ou mais.
+      multiple: true
+      options:
+        - Moda & Têxtil
+        - Calçado
+        - Casa & Decoração
+        - Beleza & Cuidado
+        - Alimentação
+        - Bebidas
+        - Papelaria & Arte
+        - Desporto & Mobilidade
+        - Crianças
+        - Lojas multimarca
+        - Outros
+    validations: { required: true }
+  - type: input
+    id: produtos
+    attributes:
+      label: Produtos (palavras-chave)
+      description: O que vendem, separado por vírgulas. É o que as pessoas pesquisam.
+      placeholder: "ex.: pantufas, chinelos, meias"
+    validations: { required: true }
+  - type: input
+    id: produzido
+    attributes:
+      label: Onde é produzido?
+      description: Cidade ou vila onde os produtos são feitos.
+      placeholder: "ex.: São João da Madeira"
+    validations: { required: true }
+  - type: dropdown
+    id: distrito
+    attributes:
+      label: Distrito / Região
+      options:
+        - Aveiro
+        - Beja
+        - Braga
+        - Bragança
+        - Castelo Branco
+        - Coimbra
+        - Évora
+        - Faro
+        - Guarda
+        - Leiria
+        - Lisboa
+        - Portalegre
+        - Porto
+        - Santarém
+        - Setúbal
+        - Viana do Castelo
+        - Vila Real
+        - Viseu
+        - Açores
+        - Madeira
+    validations: { required: true }
+  - type: dropdown
+    id: producao
+    attributes:
+      label: Quanto é feito em Portugal?
+      options:
+        - Tudo (100% feito em Portugal)
+        - A maior parte
+        - Não sei
+    validations: { required: true }
+  - type: input
+    id: fonte
+    attributes:
+      label: Onde se confirma que é feito em Portugal?
+      description: Link para a página da marca, rótulo, artigo… Acelera muito a aprovação.
+      placeholder: "https://"
+  - type: input
+    id: website
+    attributes:
+      label: Website
+      placeholder: "https://"
+  - type: dropdown
+    id: online
+    attributes:
+      label: Vende online?
+      options: ["Sim", "Não", "Não sei"]
+    validations: { required: true }
+  - type: input
+    id: instagram
+    attributes:
+      label: Instagram
+      description: Só o nome de utilizador, sem @.
+  - type: input
+    id: email
+    attributes:
+      label: Email comercial (opcional)
+      description: Apenas um email público da empresa (ex.: geral@, loja@).
+  - type: input
+    id: telefone
+    attributes:
+      label: Telefone comercial (opcional)
+  - type: textarea
+    id: lojas
+    attributes:
+      label: Lojas ou locais visitáveis (opcional)
+      description: |
+        Uma por linha, no formato `Nome | tipo | morada`. Tipo: loja, fabrica, atelier ou sede.
+        A posição no mapa é calculada a partir da morada.
+      placeholder: |
+        Loja do Porto | loja | Rua das Flores 22, Porto
+        Fábrica | fabrica | Rua Exemplo 1, 3700-000 São João da Madeira
+  - type: dropdown
+    id: relacao
+    attributes:
+      label: Qual é a sua relação com a marca?
+      options:
+        - Sou da marca / tenho autorização para a representar
+        - Sou cliente / fã da marca
+    validations: { required: true }
+  - type: checkboxes
+    id: confirmacoes
+    attributes:
+      label: Confirmações
+      options:
+        - label: Os produtos são produzidos (no todo ou na maior parte) em Portugal, tanto quanto sei.
+          required: true
+        - label: Todos os dados acima são públicos e da empresa — não são dados pessoais de terceiros.
+          required: true
+        - label: Aceito que esta informação seja publicada no site sob a licença CC BY 4.0.
+          required: true

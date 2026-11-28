@@ -1,0 +1,17 @@
+name: Cutipol
+description: Talheres de design produzidos na região de Guimarães.
+categories: [casa]
+keywords: [talheres, garfos, facas, cozinha]
+made_in: Guimarães
+district: Braga
+website: https://cutipol.pt
+online_shop: true
+locations:
+  - label: Guimarães
+    kind: sede
+    lat: 41.4425
+    lng: -8.2918
+source: comunidade
+sample: true
+added: 2026-11-27
+checked: 2026-11-27

@@ -1,0 +1,8 @@
+# Configuração geral. Mudar o nome do site = mudar "title" aqui.
+title: Feito em Portugal
+tagline: Marcas portuguesas, feitas cá.
+url: https://gscloud444.github.io/madeinportugal/
+repo: gscloud444/madeinportugal
+# Email só para pedidos de remoção/correção de quem não tem conta GitHub.
+# Use um endereço dedicado (ex.: um alias), não o seu pessoal.
+contact_email: contacto@exemplo.pt

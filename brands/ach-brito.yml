@@ -1,0 +1,18 @@
+name: Ach. Brito
+description: Saboaria tradicional de Vila do Conde, com sabonetes e fragrâncias de inspiração clássica.
+categories: [beleza]
+keywords: [sabonetes, sabonete, creme de mãos, colónia]
+made_in: Vila do Conde
+district: Porto
+website: https://achbrito.com
+online_shop: true
+locations:
+  - label: Fábrica
+    kind: fabrica
+    address: Vila do Conde
+    lat: 41.3536
+    lng: -8.7471
+source: comunidade
+sample: true
+added: 2026-11-27
+checked: 2026-11-27

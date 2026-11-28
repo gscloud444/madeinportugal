@@ -1,0 +1,17 @@
+name: Ramirez
+description: A conserveira em atividade mais antiga do mundo, fundada em 1853, hoje em Matosinhos.
+categories: [alimentacao]
+keywords: [conservas, sardinhas, atum, peixe]
+made_in: Matosinhos
+district: Porto
+website: https://ramirez.pt
+online_shop: false
+locations:
+  - label: Fábrica
+    kind: fabrica
+    lat: 41.1870
+    lng: -8.7000
+source: comunidade
+sample: true
+added: 2026-11-27
+checked: 2026-11-27
